@@ -1,0 +1,924 @@
+
+/* =========================================
+   PAGINA DISCIPLINE - HBS
+========================================= */
+
+.discipline-page {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 28px 36px 40px;
+  box-sizing: border-box;
+  color: #202020;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.discipline-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 5px;
+  padding: 0 4px;
+}
+
+.discipline-header-main {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+}
+
+.discipline-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  padding: 5px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 2px solid #e5e5e5;
+  border-radius: 14px;
+}
+
+.discipline-brand img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.discipline-header-text {
+  min-width: 0;
+}
+
+.discipline-header h2 {
+  margin: 5px 0;
+  color: #202020;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.page-kicker {
+  margin: 0;
+  color: #e0001b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.page-description {
+  margin: 7px 0 0;
+  color: #707070;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.discipline-header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  gap: 11px;
+}
+
+/* =========================================
+   PULSANTI
+========================================= */
+
+.discipline-primary-button,
+.discipline-secondary-button,
+.discipline-dashboard-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.discipline-primary-button {
+  color: #ffffff;
+  background: #e0001b;
+  border: 2px solid #e0001b;
+}
+
+.discipline-primary-button:hover {
+  background: #bd0017;
+  border-color: #bd0017;
+  transform: translateY(-1px);
+  box-shadow: 0 5px 12px rgba(224, 0, 27, 0.18);
+}
+
+.discipline-dashboard-button {
+  color: #202020;
+  background: #ffffff;
+  border: 2px solid #d6d6d6;
+}
+
+.discipline-dashboard-button:hover {
+  color: #e0001b;
+  border-color: #e0001b;
+  background: #fff7f8;
+}
+
+.discipline-primary-button:disabled,
+.discipline-secondary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.discipline-secondary-button {
+  color: #333333;
+  background: #f3f4f6;
+  border: 2px solid #d9dce1;
+}
+
+.discipline-secondary-button:hover {
+  background: #e8e9ec;
+}
+
+/* =========================================
+   RIEPILOGO
+========================================= */
+
+.discipline-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.discipline-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  padding: 21px;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.discipline-summary-card:hover {
+  border-color: #e0001b;
+  box-shadow: 0 4px 13px rgba(0, 0, 0, 0.045);
+}
+
+.discipline-summary-card span {
+  display: block;
+  margin-bottom: 5px;
+  color: #777777;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.discipline-summary-card strong {
+  color: #202020;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.discipline-summary-icon,
+.disciplina-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  border-radius: 11px;
+  background: #fff0f2;
+  color: #e0001b;
+}
+
+.discipline-summary-icon.attive {
+  color: #16834a;
+  background: #e8f7ee;
+}
+
+.discipline-summary-icon.non-attive {
+  color: #b96b16;
+  background: #fff3e8;
+}
+
+/* =========================================
+   CONTENUTO PRINCIPALE
+========================================= */
+
+.discipline-content {
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  border: 2px solid #d8d8d8;
+  border-radius: 13px;
+}
+
+/* =========================================
+   RICERCA E FILTRI
+========================================= */
+
+.discipline-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 19px 21px;
+  background: #fafafa;
+  border-bottom: 2px solid #dedede;
+}
+
+.discipline-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 420px;
+  height: 43px;
+  padding: 0 13px;
+  color: #888888;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 9px;
+  transition: border-color 0.2s ease;
+}
+
+.discipline-search:focus-within {
+  border-color: #e0001b;
+}
+
+.discipline-search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #202020;
+  font-size: 13px;
+}
+
+.discipline-search input::placeholder {
+  color: #999999;
+}
+
+.discipline-toolbar select {
+  min-width: 190px;
+  height: 43px;
+  padding: 0 12px;
+  color: #333333;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 9px;
+  outline: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.discipline-toolbar select:focus {
+  border-color: #e0001b;
+}
+
+/* =========================================
+   TABELLA
+========================================= */
+
+.discipline-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.discipline-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.discipline-table th {
+  padding: 15px 19px;
+  color: #555555;
+  background: #f3f3f3;
+  border-bottom: 2px solid #d8d8d8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  white-space: nowrap;
+}
+
+.discipline-table td {
+  padding: 16px 19px;
+  border-top: 1px solid #eeeeee;
+  color: #444444;
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.discipline-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.discipline-table tbody tr:hover {
+  background: #fff8f8;
+}
+
+.disciplina-person {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.disciplina-person strong {
+  color: #202020;
+  font-weight: 750;
+}
+
+.disciplina-avatar {
+  width: 39px;
+  height: 39px;
+  border: 1px solid #f3d4d8;
+}
+
+.disciplina-category {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 11px;
+  border-radius: 20px;
+  background: #fff0f2;
+  color: #c90019;
+  font-size: 11px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.disciplina-category.unassigned {
+  background: #fff3e5;
+  color: #a45b12;
+}
+
+.disciplina-description {
+  display: inline-block;
+  max-width: 300px;
+  color: #707070;
+  line-height: 1.5;
+}
+
+.disciplina-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.disciplina-status.active {
+  color: #16834a;
+  background: #e8f7ee;
+}
+
+.disciplina-status.inactive {
+  color: #b45309;
+  background: #fff3e8;
+}
+
+/* =========================================
+   AZIONI TABELLA
+========================================= */
+
+.disciplina-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.disciplina-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.disciplina-action.edit {
+  color: #2457a6;
+  background: #edf3ff;
+}
+
+.disciplina-action.edit:hover {
+  background: #dce8ff;
+  border-color: #b8d0ff;
+}
+
+.disciplina-action.disable {
+  color: #d34b2c;
+  background: #fff0eb;
+}
+
+.disciplina-action.disable:hover {
+  background: #ffe0d5;
+  border-color: #ffc2ae;
+}
+
+.disciplina-action.enable {
+  color: #16834a;
+  background: #e8f7ee;
+}
+
+.disciplina-action.enable:hover {
+  background: #d3f0de;
+  border-color: #a9dfbd;
+}
+
+/* =========================================
+   STATO VUOTO E CARICAMENTO
+========================================= */
+
+.discipline-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  min-height: 270px;
+  padding: 35px 20px;
+  color: #999999;
+  text-align: center;
+}
+
+.discipline-empty h3 {
+  margin: 5px 0 0;
+  color: #202020;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.discipline-empty p {
+  max-width: 390px;
+  margin: 0 0 8px;
+  color: #777777;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   MESSAGGI
+========================================= */
+
+.discipline-message {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.discipline-message.success {
+  color: #166534;
+  background: #e8f7ee;
+  border: 2px solid #bbebca;
+}
+
+.discipline-message.error {
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 2px solid #fecaca;
+}
+
+.discipline-message button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 3px;
+  color: inherit;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* =========================================
+   MODALE
+========================================= */
+
+.discipline-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 15, 15, 0.62);
+  backdrop-filter: blur(4px);
+}
+
+.discipline-modal {
+  width: 100%;
+  max-width: 540px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 27px;
+  background: #ffffff;
+  border: 2px solid #e2e2e2;
+  border-radius: 15px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
+}
+
+.discipline-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+  padding-bottom: 18px;
+  border-bottom: 2px solid #eeeeee;
+}
+
+.discipline-modal-header h3 {
+  margin: 6px 0 0;
+  color: #202020;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.discipline-modal-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  color: #555555;
+  background: #f1f1f1;
+  border: 1px solid #dedede;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.discipline-modal-close:hover {
+  color: #e0001b;
+  background: #fff0f2;
+  border-color: #e0001b;
+}
+
+.discipline-modal-close:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.discipline-form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 19px;
+}
+
+.discipline-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #333333;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.discipline-form-grid input,
+.discipline-form-grid select,
+.discipline-form-grid textarea {
+  width: 100%;
+  min-height: 43px;
+  padding: 11px 12px;
+  color: #202020;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 400;
+  box-sizing: border-box;
+}
+
+.discipline-form-grid textarea {
+  resize: vertical;
+  min-height: 85px;
+}
+
+.discipline-form-grid input:focus,
+.discipline-form-grid select:focus,
+.discipline-form-grid textarea:focus {
+  border-color: #e0001b;
+  box-shadow: 0 0 0 3px rgba(224, 0, 27, 0.08);
+}
+
+.discipline-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+  padding-top: 19px;
+  border-top: 2px solid #eeeeee;
+}
+
+/* =========================================
+   ANIMAZIONE CARICAMENTO
+========================================= */
+
+.discipline-loader {
+  animation: discipline-spin 1s linear infinite;
+}
+
+@keyframes discipline-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   DESKTOP - SCHERMI GRANDI
+========================================= */
+
+@media (min-width: 1500px) {
+  .discipline-page {
+    max-width: 1550px;
+    padding-left: 42px;
+    padding-right: 42px;
+  }
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .discipline-page {
+    padding: 25px 26px 35px;
+    gap: 22px;
+  }
+
+  .discipline-header h2 {
+    font-size: 27px;
+  }
+
+  .discipline-summary-card {
+    padding: 17px;
+  }
+
+  .discipline-table th,
+  .discipline-table td {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .discipline-page {
+    padding: 23px 20px 30px;
+    gap: 20px;
+  }
+
+  .discipline-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .discipline-header-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .discipline-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+
+  .discipline-summary-card {
+    padding: 16px;
+  }
+
+  .discipline-toolbar {
+    padding: 16px;
+  }
+
+  .discipline-table {
+    min-width: 740px;
+  }
+}
+
+/* =========================================
+   SMARTPHONE
+========================================= */
+
+@media (max-width: 600px) {
+  .discipline-page {
+    padding: 18px 13px 25px;
+    gap: 17px;
+  }
+
+  .discipline-header {
+    gap: 17px;
+    padding: 0;
+  }
+
+  .discipline-header-main {
+    align-items: center;
+    gap: 12px;
+  }
+
+  .discipline-brand {
+    width: 58px;
+    height: 58px;
+    border-radius: 11px;
+  }
+
+  .discipline-header h2 {
+    font-size: 23px;
+  }
+
+  .page-kicker {
+    font-size: 9px;
+    letter-spacing: 0.9px;
+  }
+
+  .page-description {
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  .discipline-header-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+
+  .discipline-primary-button,
+  .discipline-dashboard-button,
+  .discipline-secondary-button {
+    min-height: 42px;
+    padding: 0 10px;
+    gap: 6px;
+    font-size: 11px;
+  }
+
+  .discipline-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .discipline-summary-card {
+    gap: 10px;
+    padding: 13px 11px;
+    border-radius: 10px;
+  }
+
+  .discipline-summary-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .discipline-summary-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .discipline-summary-card span {
+    font-size: 10px;
+  }
+
+  .discipline-summary-card strong {
+    font-size: 22px;
+  }
+
+  .discipline-content {
+    border-radius: 10px;
+  }
+
+  .discipline-toolbar {
+    padding: 13px;
+    gap: 11px;
+  }
+
+  .discipline-search,
+  .discipline-toolbar select {
+    max-width: none;
+    width: 100%;
+    height: 41px;
+    min-width: 0;
+  }
+
+  .discipline-table {
+    min-width: 700px;
+  }
+
+  .discipline-table th {
+    padding: 12px;
+    font-size: 9px;
+  }
+
+  .discipline-table td {
+    padding: 12px;
+    font-size: 12px;
+  }
+
+  .discipline-message {
+    padding: 11px 12px;
+    font-size: 12px;
+  }
+
+  .discipline-modal-overlay {
+    padding: 12px;
+  }
+
+  .discipline-modal {
+    padding: 19px;
+    max-height: 92vh;
+    border-radius: 12px;
+  }
+
+  .discipline-modal-header {
+    margin-bottom: 19px;
+    padding-bottom: 14px;
+  }
+
+  .discipline-modal-header h3 {
+    font-size: 18px;
+  }
+
+  .discipline-form-grid {
+    gap: 15px;
+  }
+
+  .discipline-modal-footer {
+    margin-top: 20px;
+    padding-top: 15px;
+  }
+}
+
+/* =========================================
+   SMARTPHONE PICCOLI
+========================================= */
+
+@media (max-width: 380px) {
+  .discipline-page {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .discipline-brand {
+    width: 50px;
+    height: 50px;
+  }
+
+  .discipline-header h2 {
+    font-size: 21px;
+  }
+
+  .discipline-header-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .discipline-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .discipline-summary-card {
+    padding: 13px;
+  }
+
+  .discipline-modal {
+    padding: 15px;
+  }
+}

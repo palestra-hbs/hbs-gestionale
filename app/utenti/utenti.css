@@ -1,0 +1,930 @@
+
+/* =========================================
+   PAGINA UTENTI
+========================================= */
+
+.utenti-page {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 28px 36px 40px;
+  color: #202020;
+  box-sizing: border-box;
+}
+
+.utenti-page *,
+.utenti-page *::before,
+.utenti-page *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HEADER HBS
+========================================= */
+
+.utenti-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  margin-bottom: 23px;
+  padding: 20px 23px;
+  background: #fff;
+  border: 2px solid #dedede;
+  border-left: 5px solid #E0001B;
+  border-radius: 12px;
+}
+
+.utenti-header-left {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-width: 0;
+}
+
+/* Logo */
+
+.utenti-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 76px;
+  width: 76px;
+  height: 76px;
+  padding: 5px;
+  overflow: hidden;
+  background: #fff;
+  border: 2px solid #e5e5e5;
+  border-radius: 12px;
+}
+
+.utenti-brand img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Titolo */
+
+.utenti-header-content {
+  min-width: 0;
+}
+
+.utenti-eyebrow {
+  display: block;
+  margin: 0 0 6px;
+  color: #E0001B;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.utenti-header h1 {
+  margin: 5px 0 7px;
+  color: #202020;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.utenti-header p {
+  margin: 0;
+  color: #777;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Dashboard */
+
+.utenti-header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-shrink: 0;
+}
+
+.utenti-dashboard-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 42px;
+  padding: 0 17px;
+  border: 2px solid #d5d5d5;
+  border-radius: 8px;
+  background: #fff;
+  color: #292929;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.utenti-dashboard-btn:hover {
+  color: #E0001B;
+  background: #fff6f7;
+  border-color: #E0001B;
+}
+
+/* =========================================
+   SCHEDE
+========================================= */
+
+.utenti-card {
+  width: 100%;
+  margin-bottom: 22px;
+  padding: 24px;
+  background: #fff;
+  border: 2px solid #e2e2e2;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(32, 32, 32, 0.04);
+}
+
+/* Titoli schede */
+
+.utenti-card-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  margin-bottom: 24px;
+  color: #E0001B;
+}
+
+.utenti-card-title > svg {
+  flex-shrink: 0;
+}
+
+.utenti-card-title h2 {
+  margin: 0 0 5px;
+  color: #202020;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.utenti-card-title p {
+  margin: 0;
+  color: #888;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   FORM CREAZIONE UTENTE
+========================================= */
+
+.utenti-form {
+  width: 100%;
+}
+
+.utenti-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.utenti-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.utenti-field label {
+  color: #333;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.utenti-field input,
+.utenti-field select,
+.utenti-search input {
+  width: 100%;
+  min-width: 0;
+  min-height: 43px;
+  padding: 11px 13px;
+  border: 2px solid #e2e2e2;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  color: #202020;
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.utenti-field input::placeholder,
+.utenti-search input::placeholder {
+  color: #aaa;
+}
+
+.utenti-field input:focus,
+.utenti-field select:focus,
+.utenti-search input:focus {
+  border-color: #E0001B;
+  box-shadow: 0 0 0 3px rgba(224, 0, 27, 0.08);
+}
+
+/* Pulsante crea */
+
+.utenti-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.utenti-form-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 43px;
+  padding: 0 19px;
+  border: 2px solid #E0001B;
+  border-radius: 8px;
+  background: #E0001B;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.utenti-form-actions button:hover:not(:disabled) {
+  background: #bd0017;
+  border-color: #bd0017;
+  transform: translateY(-1px);
+}
+
+.utenti-form-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   ELENCO UTENTI E RICERCA
+========================================= */
+
+.utenti-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.utenti-list-header .utenti-card-title {
+  margin-bottom: 20px;
+}
+
+.utenti-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 270px;
+  min-width: 0;
+  margin-bottom: 20px;
+  color: #888;
+}
+
+.utenti-search > svg {
+  flex-shrink: 0;
+}
+
+.utenti-search input {
+  min-height: 41px;
+  padding: 9px 12px;
+}
+
+/* =========================================
+   TABELLA
+========================================= */
+
+.utenti-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e5e5e5;
+  border-radius: 9px;
+  scrollbar-width: thin;
+  scrollbar-color: #c5c5c5 #f3f3f3;
+}
+
+.utenti-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 12px;
+}
+
+.utenti-table th {
+  padding: 14px;
+  border-bottom: 2px solid #dedede;
+  background: #f6f6f6;
+  color: #555;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.utenti-table td {
+  padding: 15px 14px;
+  border-bottom: 1px solid #ededed;
+  color: #666;
+  vertical-align: middle;
+}
+
+.utenti-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.utenti-table tbody tr:hover {
+  background: #fffafa;
+}
+
+.utenti-table td strong {
+  color: #202020;
+  font-weight: 750;
+}
+
+/* Stato account */
+
+.utenti-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.utenti-status.attivo {
+  border: 1px solid #b9e3ca;
+  background: #edf8f1;
+  color: #16834b;
+}
+
+.utenti-status.disattivo {
+  border: 1px solid #f1c5c5;
+  background: #fff0ef;
+  color: #c23b3b;
+}
+
+/* =========================================
+   AZIONI UTENTI
+========================================= */
+
+.utenti-azioni {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.utenti-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 6px 11px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.cambia-password-btn {
+  border-color: #e5b9bf;
+  background: #fff1f3;
+  color: #bd0017;
+}
+
+.cambia-password-btn:hover {
+  border-color: #E0001B;
+  background: #ffe4e8;
+}
+
+.utenti-action-btn.disattiva {
+  border-color: #f1c5c5;
+  background: #fff0ef;
+  color: #c23b3b;
+}
+
+.utenti-action-btn.disattiva:hover {
+  background: #fde1df;
+}
+
+.utenti-action-btn.attiva {
+  border-color: #b9e3ca;
+  background: #edf8f1;
+  color: #16834b;
+}
+
+.utenti-action-btn.attiva:hover {
+  background: #d9f1e2;
+}
+
+.utenti-admin-label {
+  display: inline-flex;
+  align-items: center;
+  color: #777;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+/* =========================================
+   MESSAGGI
+========================================= */
+
+.utenti-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 13px 15px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.utenti-alert svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.utenti-alert-success {
+  border-color: #b9e3ca;
+  background: #edf8f1;
+  color: #16834b;
+}
+
+.utenti-alert-error {
+  border-color: #f1c5c5;
+  background: #fff0ef;
+  color: #c23b3b;
+}
+
+/* =========================================
+   CARICAMENTO E STATO VUOTO
+========================================= */
+
+.utenti-loading,
+.utenti-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 110px;
+  padding: 25px;
+  color: #888;
+  font-size: 13px;
+  text-align: center;
+}
+
+.utenti-spinner {
+  animation: utenti-rotazione 1s linear infinite;
+}
+
+@keyframes utenti-rotazione {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   MODALE CAMBIO PASSWORD
+========================================= */
+
+.password-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(20, 20, 20, 0.55);
+  overflow-y: auto;
+}
+
+.password-modal {
+  width: 100%;
+  max-width: 460px;
+  max-height: calc(100vh - 40px);
+  padding: 25px;
+  overflow-y: auto;
+  background: #fff;
+  border: 2px solid #e2e2e2;
+  border-top: 5px solid #E0001B;
+  border-radius: 13px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.18);
+}
+
+/* Header modale */
+
+.password-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.password-modal-header h2 {
+  margin: 0 0 6px;
+  color: #202020;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.password-modal-header p {
+  margin: 0;
+  color: #888;
+  font-size: 12px;
+}
+
+.password-modal-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  background: #f7f7f7;
+  color: #555;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.password-modal-close:hover {
+  background: #fff0f2;
+  color: #E0001B;
+  border-color: #edc4c9;
+}
+
+/* Input password modale */
+
+.password-modal-input {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.password-modal-input input {
+  width: 100%;
+  min-width: 0;
+  padding-right: 45px;
+}
+
+.password-modal-input button {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: #888;
+  cursor: pointer;
+}
+
+.password-modal-input button:hover {
+  color: #E0001B;
+}
+
+/* Pulsanti modale */
+
+.password-modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.password-modal-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.password-modal-cancel {
+  border-color: #d5d5d5 !important;
+  background: #fff;
+  color: #444;
+}
+
+.password-modal-cancel:hover:not(:disabled) {
+  border-color: #999 !important;
+  background: #f5f5f5;
+}
+
+.password-modal-save {
+  border-color: #E0001B !important;
+  background: #E0001B;
+  color: #fff;
+}
+
+.password-modal-save:hover:not(:disabled) {
+  border-color: #bd0017 !important;
+  background: #bd0017;
+}
+
+.password-modal-actions button:disabled,
+.password-modal-close:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .utenti-page {
+    padding: 22px 20px 32px;
+  }
+
+  .utenti-header {
+    padding: 15px;
+  }
+
+  .utenti-brand {
+    flex-basis: 65px;
+    width: 65px;
+    height: 65px;
+  }
+
+  .utenti-header h1 {
+    font-size: 22px;
+  }
+
+  .utenti-dashboard-btn {
+    min-height: 39px;
+    padding: 0 13px;
+    font-size: 11px;
+  }
+
+  .utenti-card {
+    padding: 21px;
+  }
+
+  .utenti-form-grid {
+    gap: 17px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE SMARTPHONE
+========================================= */
+
+@media (max-width: 760px) {
+  .utenti-page {
+    padding: 16px 14px 25px;
+  }
+
+  .utenti-header {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin-bottom: 17px;
+  }
+
+  .utenti-header h1 {
+    font-size: 21px;
+  }
+
+  .utenti-header-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .utenti-dashboard-btn {
+    width: 100%;
+  }
+
+  .utenti-card {
+    padding: 18px;
+    margin-bottom: 17px;
+  }
+
+  .utenti-form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .utenti-list-header {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .utenti-search {
+    width: 100%;
+    margin-bottom: 17px;
+  }
+
+  .utenti-table {
+    min-width: 850px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE SMARTPHONE PICCOLO
+========================================= */
+
+@media (max-width: 600px) {
+  .utenti-page {
+    padding: 12px 10px 22px;
+  }
+
+  .utenti-header {
+    flex-direction: column;
+    gap: 14px;
+    padding: 13px;
+  }
+
+  .utenti-header-left {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .utenti-brand {
+    flex-basis: 54px;
+    width: 54px;
+    height: 54px;
+    padding: 4px;
+    border-radius: 9px;
+  }
+
+  .utenti-eyebrow {
+    margin-bottom: 5px;
+    font-size: 9px;
+  }
+
+  .utenti-header h1 {
+    margin: 4px 0 6px;
+    font-size: 20px;
+  }
+
+  .utenti-header p {
+    font-size: 11px;
+  }
+
+  .utenti-header-actions {
+    width: 100%;
+  }
+
+  .utenti-dashboard-btn {
+    min-height: 39px;
+    font-size: 11px;
+  }
+
+  .utenti-card {
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .utenti-card-title {
+    gap: 9px;
+    margin-bottom: 19px;
+  }
+
+  .utenti-card-title h2 {
+    font-size: 15px;
+  }
+
+  .utenti-card-title p {
+    font-size: 11px;
+  }
+
+  .utenti-field label {
+    font-size: 11px;
+  }
+
+  .utenti-field input,
+  .utenti-field select {
+    min-height: 42px;
+    font-size: 12px;
+  }
+
+  .utenti-form-actions {
+    margin-top: 19px;
+  }
+
+  .utenti-form-actions button {
+    width: 100%;
+    min-height: 42px;
+    font-size: 12px;
+  }
+
+  .utenti-table th {
+    padding: 12px;
+    font-size: 9px;
+  }
+
+  .utenti-table td {
+    padding: 13px 12px;
+    font-size: 11px;
+  }
+
+  .utenti-alert {
+    padding: 11px 12px;
+    font-size: 11px;
+  }
+
+  .password-modal-overlay {
+    align-items: center;
+    padding: 12px;
+  }
+
+  .password-modal {
+    max-height: calc(100vh - 24px);
+    padding: 19px;
+  }
+
+  .password-modal-header h2 {
+    font-size: 17px;
+  }
+
+  .password-modal-header p {
+    font-size: 11px;
+  }
+
+  .password-modal-actions {
+    flex-direction: column-reverse;
+    gap: 8px;
+  }
+
+  .password-modal-actions button {
+    width: 100%;
+    min-height: 41px;
+  }
+}
+
+/* TELEFONI MOLTO PICCOLI */
+
+@media (max-width: 360px) {
+  .utenti-brand {
+    flex-basis: 48px;
+    width: 48px;
+    height: 48px;
+  }
+
+  .utenti-header h1 {
+    font-size: 18px;
+  }
+
+  .utenti-header-left {
+    gap: 10px;
+  }
+
+  .utenti-card {
+    padding: 13px;
+  }
+
+  .password-modal {
+    padding: 15px;
+  }
+}
+
+/* DESKTOP AMPIO */
+
+@media (min-width: 1551px) {
+  .utenti-page {
+    max-width: 1650px;
+  }
+}

@@ -1,0 +1,1478 @@
+
+/* =========================================
+   HBS - PAGINA ISTRUTTORI
+========================================= */
+
+.istruttori-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  color: #202020;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   INTESTAZIONE
+========================================= */
+
+.istruttori-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 20px;
+  background: #fff;
+  border: 2px solid #dedede;
+  border-left: 5px solid #E0001B;
+  border-radius: 12px;
+}
+
+.istruttori-header-main {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-width: 0;
+}
+
+.istruttori-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 76px;
+  height: 76px;
+  padding: 5px;
+  background: #fff;
+  border: 2px solid #e5e5e5;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.istruttori-brand img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.istruttori-header-text {
+  min-width: 0;
+}
+
+.istruttori-header h2 {
+  margin: 5px 0 7px;
+  color: #202020;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.istruttori-header .page-kicker,
+.istruttori-modal-header .page-kicker {
+  margin: 0 0 6px;
+  color: #E0001B;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.istruttori-header .page-description {
+  margin: 0;
+  color: #777;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.istruttori-header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  gap: 10px;
+}
+
+.istruttori-dashboard-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 16px;
+  color: #292929;
+  background: #fff;
+  border: 2px solid #d5d5d5;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.istruttori-dashboard-button:hover {
+  color: #E0001B;
+  background: #fff6f7;
+  border-color: #E0001B;
+}
+
+/* =========================================
+   PULSANTI
+========================================= */
+
+.istruttori-primary-button,
+.istruttori-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 42px;
+  padding: 0 17px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.istruttori-primary-button {
+  color: #fff;
+  background: #E0001B;
+  border: 2px solid #E0001B;
+  box-shadow: 0 3px 8px rgba(224, 0, 27, 0.13);
+}
+
+.istruttori-primary-button:hover {
+  background: #bd0017;
+  border-color: #bd0017;
+  transform: translateY(-1px);
+}
+
+.istruttori-secondary-button {
+  color: #444;
+  background: #fff;
+  border: 2px solid #dedede;
+}
+
+.istruttori-secondary-button:hover {
+  color: #202020;
+  background: #f5f5f5;
+  border-color: #c9c9c9;
+}
+
+.istruttori-primary-button:disabled,
+.istruttori-secondary-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =========================================
+   RIEPILOGO
+========================================= */
+
+.istruttori-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.istruttori-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 17px;
+  background: #fff;
+  border: 2px solid #dedede;
+  border-radius: 11px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.025);
+}
+
+.istruttori-summary-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  color: #E0001B;
+  background: #fff0f1;
+  border-radius: 10px;
+}
+
+.istruttori-summary-icon.attivi {
+  color: #16835b;
+  background: #e8f7ef;
+}
+
+.istruttori-summary-icon.non-attivi {
+  color: #a16a24;
+  background: #fff5e6;
+}
+
+.istruttori-summary-card div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.istruttori-summary-card span {
+  color: #777;
+  font-size: 12px;
+}
+
+.istruttori-summary-card strong {
+  color: #202020;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+/* =========================================
+   CONTENITORE PRINCIPALE
+========================================= */
+
+.istruttori-content {
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 2px solid #d8d8d8;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.025);
+}
+
+/* =========================================
+   RICERCA E FILTRI
+========================================= */
+
+.istruttori-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 17px 19px;
+  background: #fafafa;
+  border-bottom: 2px solid #dedede;
+}
+
+.istruttori-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 390px;
+  height: 42px;
+  padding: 0 12px;
+  color: #888;
+  background: #fff;
+  border: 1.5px solid #d5d5d5;
+  border-radius: 8px;
+}
+
+.istruttori-search:focus-within {
+  border-color: #E0001B;
+  box-shadow: 0 0 0 3px rgba(224, 0, 27, 0.07);
+}
+
+.istruttori-search input {
+  width: 100%;
+  color: #202020;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  font-size: 12px;
+}
+
+.istruttori-search input::placeholder {
+  color: #999;
+}
+
+.istruttori-toolbar select {
+  min-width: 180px;
+  height: 42px;
+  padding: 0 12px;
+  color: #444;
+  background: #fff;
+  border: 1.5px solid #d5d5d5;
+  border-radius: 8px;
+  font-size: 12px;
+  outline: none;
+}
+
+.istruttori-toolbar select:focus {
+  border-color: #E0001B;
+}
+
+/* =========================================
+   TABELLE
+========================================= */
+
+.istruttori-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.istruttori-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.istruttori-table thead {
+  background: #f5f5f5;
+}
+
+.istruttori-table th {
+  padding: 13px 16px;
+  color: #666;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  white-space: nowrap;
+  border-bottom: 2px solid #dedede;
+}
+
+.istruttori-table td {
+  padding: 13px 16px;
+  border-top: 1px solid #e5e5e5;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.istruttori-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.istruttori-table tbody tr:hover {
+  background: #fffafa;
+}
+
+/* ANAGRAFICA */
+
+.istruttore-person {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 180px;
+}
+
+.istruttore-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  color: #E0001B;
+  background: #fff0f1;
+  border: 1.5px solid #ffcbd1;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.istruttore-person div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.istruttore-person strong {
+  color: #252525;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.istruttore-person span {
+  color: #999;
+  font-size: 10px;
+}
+
+/* DISCIPLINE */
+
+.istruttore-discipline-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.istruttore-discipline-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 9px;
+  color: #b90017;
+  background: #fff0f1;
+  border: 1px solid #ffcbd1;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.istruttore-no-discipline {
+  color: #999;
+  font-size: 11px;
+  font-style: italic;
+}
+
+/* STATO */
+
+.istruttore-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.istruttore-status.active {
+  color: #16835b;
+  background: #e8f7ef;
+}
+
+.istruttore-status.inactive {
+  color: #9b6b28;
+  background: #fff5e6;
+}
+
+/* AZIONI */
+
+.istruttore-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.istruttore-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.istruttore-action.compensation {
+  color: #b90017;
+  background: #fff0f1;
+}
+
+.istruttore-action.compensation:hover {
+  background: #ffe0e3;
+}
+
+.istruttore-action.edit {
+  color: #444;
+  background: #f1f1f1;
+}
+
+.istruttore-action.edit:hover {
+  color: #202020;
+  background: #e5e5e5;
+}
+
+.istruttore-action.disable {
+  color: #bd7633;
+  background: #fff5e9;
+}
+
+.istruttore-action.disable:hover {
+  background: #ffecd2;
+}
+
+.istruttore-action.enable {
+  color: #16835b;
+  background: #e8f7ef;
+}
+
+.istruttore-action.enable:hover {
+  background: #d7f0e2;
+}
+
+/* =========================================
+   CARICAMENTO E STATO VUOTO
+========================================= */
+
+.istruttori-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+  padding: 35px 20px;
+  color: #999;
+  text-align: center;
+}
+
+.istruttori-empty h3 {
+  margin: 14px 0 6px;
+  color: #292929;
+  font-size: 16px;
+}
+
+.istruttori-empty p {
+  max-width: 400px;
+  margin: 0 0 17px;
+  color: #888;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.istruttori-loader {
+  animation: istruttori-spin 1s linear infinite;
+}
+
+@keyframes istruttori-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* MESSAGGI */
+
+.istruttori-message {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.istruttori-message.success {
+  color: #16764f;
+  background: #eaf8f0;
+  border: 1.5px solid #b8e3cb;
+}
+
+.istruttori-message.error {
+  color: #b33a3a;
+  background: #fff0f0;
+  border: 1.5px solid #efbebe;
+}
+
+.istruttori-message button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+/* =========================================
+   FINESTRE MODALI
+========================================= */
+
+.istruttori-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+  background: rgba(20, 20, 20, 0.58);
+  backdrop-filter: blur(4px);
+}
+
+.istruttori-modal {
+  width: 100%;
+  max-width: 590px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  background: #fff;
+  border: 2px solid #d8d8d8;
+  border-radius: 13px;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.2);
+}
+
+.istruttori-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 23px 25px;
+  border-bottom: 2px solid #e5e5e5;
+}
+
+.istruttori-modal-header h3 {
+  margin: 0;
+  color: #202020;
+  font-size: 19px;
+  font-weight: 750;
+}
+
+.istruttori-modal-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  color: #666;
+  background: #f3f3f3;
+  border: 1px solid #dedede;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.istruttori-modal-close:hover {
+  color: #E0001B;
+  background: #fff0f1;
+}
+
+.istruttori-modal form {
+  padding: 23px 25px 25px;
+}
+
+/* CAMPI MODULI */
+
+.istruttori-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.istruttori-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #444;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.istruttori-form-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+.istruttori-form-grid input,
+.istruttori-form-grid textarea,
+.istruttori-form-grid select {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 12px;
+  color: #252525;
+  background: #fafafa;
+  border: 1.5px solid #d5d5d5;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  transition: 0.2s ease;
+}
+
+.istruttori-form-grid input:focus,
+.istruttori-form-grid textarea:focus,
+.istruttori-form-grid select:focus {
+  background: #fff;
+  border-color: #E0001B;
+  box-shadow: 0 0 0 3px rgba(224, 0, 27, 0.07);
+}
+
+.istruttori-form-grid textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+.istruttori-form-grid input:disabled,
+.istruttori-form-grid select:disabled {
+  color: #888;
+  background: #f1f1f1;
+  cursor: not-allowed;
+}
+
+.istruttori-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+  padding-top: 19px;
+  border-top: 2px solid #e5e5e5;
+}
+
+/* =========================================
+   GESTIONE COMPENSI
+========================================= */
+
+.compensation-overlay {
+  z-index: 1100;
+}
+
+.compensation-modal {
+  max-width: 850px;
+}
+
+.compensation-subtitle {
+  margin: 7px 0 0;
+  color: #777;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.compensation-body {
+  padding: 23px 25px;
+}
+
+.compensation-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 19px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e5e5e5;
+}
+
+.compensation-section-heading h4 {
+  margin: 0 0 5px;
+  color: #252525;
+  font-size: 14px;
+}
+
+.compensation-section-heading p {
+  margin: 0;
+  color: #888;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.compensation-section-heading .istruttori-primary-button {
+  flex-shrink: 0;
+}
+
+.compensation-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 190px;
+  padding: 25px;
+  color: #E0001B;
+  background: #fffafa;
+  border: 2px dashed #e8bfc4;
+  border-radius: 11px;
+  text-align: center;
+}
+
+.compensation-empty strong {
+  color: #292929;
+  font-size: 13px;
+}
+
+.compensation-empty span {
+  max-width: 350px;
+  color: #888;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.compensation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.compensation-card {
+  padding: 17px;
+  background: #fff;
+  border: 2px solid #dedede;
+  border-radius: 10px;
+  transition: border-color 0.2s ease;
+}
+
+.compensation-card:hover {
+  border-color: #e5aab1;
+}
+
+.compensation-card.historical {
+  background: #fafafa;
+  opacity: 0.78;
+}
+
+.compensation-card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.compensation-discipline-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  color: #E0001B;
+  background: #fff0f1;
+  border-radius: 9px;
+}
+
+.compensation-card-title {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.compensation-card-title strong {
+  color: #252525;
+  font-size: 13px;
+}
+
+.compensation-card-title span {
+  color: #888;
+  font-size: 10px;
+}
+
+.compensation-state {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.compensation-state.active {
+  color: #16835b;
+  background: #e8f7ef;
+}
+
+.compensation-state.inactive {
+  color: #8b6a36;
+  background: #fff5e6;
+}
+
+.compensation-value {
+  margin: 15px 0 6px;
+  color: #E0001B;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.6;
+}
+
+.compensation-dates {
+  color: #888;
+  font-size: 10px;
+}
+
+.compensation-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 15px;
+  padding-top: 13px;
+  border-top: 1.5px solid #e5e5e5;
+}
+
+.compensation-card-actions .istruttori-secondary-button {
+  min-height: 35px;
+  padding: 0 11px;
+  font-size: 10px;
+}
+
+.compensation-end-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 35px;
+  padding: 0 11px;
+  color: #bd7633;
+  background: #fff5e9;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.compensation-end-button:hover {
+  background: #ffecd2;
+}
+
+.compensation-note {
+  margin: 15px 0 0;
+  padding: 11px 13px;
+  color: #666;
+  background: #f7f7f7;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.compensation-footer {
+  margin-top: 0;
+  padding: 16px 25px 20px;
+}
+
+/* NUOVA REGOLA */
+
+.nested-overlay {
+  z-index: 1200;
+  background: rgba(20, 20, 20, 0.68);
+}
+
+.rule-modal {
+  max-width: 590px;
+}
+
+.compensation-form-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.compensation-form-grid select {
+  width: 100%;
+  padding: 11px 12px;
+  color: #252525;
+  background: #fafafa;
+  border: 1.5px solid #d5d5d5;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.compensation-form-grid select:focus {
+  background: #fff;
+  border-color: #E0001B;
+  box-shadow: 0 0 0 3px rgba(224, 0, 27, 0.07);
+}
+
+.compensation-form-grid select:disabled {
+  color: #888;
+  background: #f1f1f1;
+  cursor: not-allowed;
+}
+
+.compensation-explanation {
+  padding: 11px 13px;
+  color: #666;
+  background: #f7f7f7;
+  border: 1.5px solid #dedede;
+  border-radius: 8px;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.compensation-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 17px;
+  padding: 14px;
+  background: #fffafa;
+  border: 2px solid #f1dfe1;
+  border-radius: 9px;
+}
+
+.compensation-preview strong {
+  margin-bottom: 2px;
+  color: #292929;
+  font-size: 11px;
+}
+
+.compensation-preview div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #666;
+  font-size: 11px;
+}
+
+.compensation-preview b {
+  color: #E0001B;
+  white-space: nowrap;
+}
+
+/* =========================================
+   RAGGRUPPAMENTO PER CATEGORIA
+========================================= */
+
+.istruttori-category-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 17px;
+}
+
+.istruttori-category-section {
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 2px solid #d8d8d8;
+  border-radius: 11px;
+}
+
+.istruttori-category-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 18px;
+  background: #f7f7f7;
+  border-bottom: 2px solid #dedede;
+  border-left: 5px solid #E0001B;
+}
+
+.istruttori-category-heading h3 {
+  margin: 0;
+  color: #252525;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.istruttori-category-heading span {
+  display: inline-block;
+  margin-top: 4px;
+  color: #888;
+  font-size: 10px;
+}
+
+.istruttori-category-empty {
+  padding: 19px;
+  color: #888;
+  font-size: 11px;
+}
+
+.istruttori-category-section .istruttori-table-wrapper {
+  border: 0;
+  border-radius: 0;
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .istruttori-page {
+    gap: 17px;
+  }
+
+  .istruttori-header {
+    padding: 15px;
+  }
+
+  .istruttori-brand {
+    width: 65px;
+    height: 65px;
+  }
+
+  .istruttori-header h2 {
+    font-size: 22px;
+  }
+
+  .istruttori-summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .istruttori-summary-card {
+    padding: 13px;
+    gap: 9px;
+  }
+
+  .istruttori-summary-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .istruttori-summary-card strong {
+    font-size: 20px;
+  }
+
+  .istruttori-summary-card span {
+    font-size: 10px;
+  }
+
+  .istruttori-table {
+    min-width: 680px;
+  }
+
+  .istruttori-toolbar {
+    gap: 10px;
+  }
+
+  .istruttori-modal {
+    max-width: 550px;
+  }
+
+  .compensation-modal {
+    max-width: 750px;
+  }
+}
+
+/* =========================================
+   TABLET PICCOLCOLI E SMARTPHONE GRANDI
+========================================= */
+
+@media (max-width: 768px) {
+  .istruttori-header {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .istruttori-header h2 {
+    font-size: 21px;
+  }
+
+  .istruttori-header .page-description {
+    max-width: 480px;
+    line-height: 1.5;
+  }
+
+  .istruttori-header-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .istruttori-primary-button,
+  .istruttori-secondary-button,
+  .istruttori-dashboard-button {
+    min-height: 39px;
+    padding: 0 13px;
+    font-size: 11px;
+  }
+
+  .istruttori-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .istruttori-summary-card {
+    padding: 13px;
+  }
+
+  .istruttori-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .istruttori-search {
+    max-width: none;
+  }
+
+  .istruttori-toolbar select {
+    width: 100%;
+  }
+
+  .istruttori-category-groups {
+    padding: 12px;
+    gap: 13px;
+  }
+
+  .istruttori-category-heading {
+    padding: 13px 15px;
+  }
+
+  .istruttori-category-heading h3 {
+    font-size: 13px;
+  }
+
+  .istruttori-category-section .istruttori-table {
+    min-width: 650px;
+  }
+
+  .istruttori-modal-overlay {
+    padding: 15px;
+  }
+
+  .compensation-body {
+    padding: 19px;
+  }
+}
+
+/* =========================================
+   SMARTPHONE
+========================================= */
+
+@media (max-width: 600px) {
+  .istruttori-page {
+    gap: 15px;
+  }
+
+  .istruttori-header {
+    flex-direction: column;
+    gap: 14px;
+    padding: 13px;
+  }
+
+  .istruttori-header-main {
+    gap: 12px;
+  }
+
+  .istruttori-brand {
+    width: 54px;
+    height: 54px;
+    border-radius: 9px;
+  }
+
+  .istruttori-header h2 {
+    font-size: 20px;
+    margin: 4px 0 6px;
+  }
+
+  .istruttori-header .page-kicker {
+    font-size: 9px;
+  }
+
+  .istruttori-header .page-description {
+    font-size: 11px;
+  }
+
+  .istruttori-header-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .istruttori-header-actions > * {
+    width: 100%;
+  }
+
+  .istruttori-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .istruttori-summary-card {
+    padding: 11px 9px;
+    gap: 8px;
+  }
+
+  .istruttori-summary-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+  }
+
+  .istruttori-summary-card strong {
+    font-size: 18px;
+  }
+
+  .istruttori-summary-card span {
+    font-size: 9px;
+  }
+
+  .istruttori-toolbar {
+    padding: 12px;
+  }
+
+  .istruttori-search,
+  .istruttori-toolbar select {
+    height: 39px;
+    font-size: 11px;
+  }
+
+  .istruttori-category-groups {
+    padding: 9px;
+    gap: 11px;
+  }
+
+  .istruttori-category-heading {
+    padding: 12px;
+  }
+
+  .istruttori-category-heading h3 {
+    font-size: 12px;
+  }
+
+  .istruttori-category-heading span {
+    font-size: 10px;
+  }
+
+  .istruttori-category-section .istruttori-table {
+    min-width: 620px;
+  }
+
+  .istruttori-empty {
+    min-height: 210px;
+    padding: 25px 15px;
+  }
+
+  .istruttori-modal-overlay {
+    align-items: center;
+    padding: 9px;
+  }
+
+  .istruttori-modal {
+    max-height: calc(100dvh - 18px);
+    border-radius: 11px;
+  }
+
+  .istruttori-modal-header {
+    padding: 15px;
+  }
+
+  .istruttori-modal-header h3 {
+    font-size: 17px;
+  }
+
+  .istruttori-modal form {
+    padding: 15px;
+  }
+
+  .istruttori-form-grid,
+  .compensation-form-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .istruttori-form-grid .full-width,
+  .compensation-form-grid .full-width {
+    grid-column: auto;
+  }
+
+  .istruttori-form-grid label {
+    font-size: 11px;
+  }
+
+  .istruttori-modal-footer {
+    flex-direction: column-reverse;
+    margin-top: 17px;
+    padding-top: 14px;
+  }
+
+  .istruttori-modal-footer button {
+    width: 100%;
+  }
+
+  .compensation-modal {
+    max-height: calc(100dvh - 18px);
+  }
+
+  .compensation-body {
+    padding: 14px;
+  }
+
+  .compensation-section-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .compensation-section-heading h4 {
+    font-size: 13px;
+  }
+
+  .compensation-section-heading .istruttori-primary-button {
+    width: 100%;
+  }
+
+  .compensation-card {
+    padding: 12px;
+  }
+
+  .compensation-card-title strong {
+    font-size: 12px;
+  }
+
+  .compensation-card-actions {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .compensation-card-actions button {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .compensation-preview div {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .compensation-footer {
+    padding: 12px 14px;
+  }
+
+  .compensation-card-top {
+    flex-wrap: wrap;
+  }
+
+  .compensation-state {
+    margin-left: auto;
+  }
+}
+
+/* =========================================
+   SMARTPHONE MOLTO PICCOLI
+========================================= */
+
+@media (max-width: 360px) {
+  .istruttori-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .istruttori-summary-card {
+    padding: 12px;
+  }
+
+  .istruttori-header h2 {
+    font-size: 18px;
+  }
+
+  .istruttori-brand {
+    width: 48px;
+    height: 48px;
+  }
+
+  .istruttori-modal-header,
+  .istruttori-modal form {
+    padding: 12px;
+  }
+
+  .compensation-card-top {
+    align-items: flex-start;
+  }
+}
+
+/* =========================================
+   SPAZIATURA DESKTOP
+========================================= */
+
+@media (min-width: 1025px) {
+  .istruttori-page {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 28px 36px 40px;
+    box-sizing: border-box;
+  }
+
+  .istruttori-header {
+    margin-bottom: 8px;
+    padding: 20px 23px;
+  }
+
+  .istruttori-content {
+    margin-top: 5px;
+  }
+}
+.istruttore-action.delete {
+  background: #fff0f1;
+  color: #d71920;
+  border: 1px solid #ffd1d5;
+}
+
+.istruttore-action.delete:hover:not(:disabled) {
+  background: #d71920;
+  color: #ffffff;
+  border-color: #d71920;
+}
+
+.istruttore-action:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

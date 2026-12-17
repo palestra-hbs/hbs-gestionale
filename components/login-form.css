@@ -1,0 +1,205 @@
+
+/* =========================================
+   LOGIN FORM - HBS
+========================================= */
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.login-form label {
+  margin-top: 12px;
+  color: #292929;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* =========================================
+   CAMPI EMAIL E PASSWORD
+========================================= */
+
+.login-input-wrap {
+  min-height: 54px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 15px;
+
+  border: 1px solid #f0b8bf;
+  border-radius: 13px;
+
+  color: #99999f;
+  background: #ffffff;
+
+  box-shadow:
+    0 3px 7px rgba(32, 32, 32, 0.035),
+    0 2px 0 rgba(224, 0, 27, 0.07);
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.login-input-wrap:focus-within {
+  border-color: #e0001b;
+
+  box-shadow:
+    0 0 0 3px rgba(224, 0, 27, 0.09),
+    0 4px 10px rgba(224, 0, 27, 0.08);
+
+  transform: translateY(-1px);
+}
+
+.login-input-wrap > svg {
+  flex-shrink: 0;
+  color: #e0001b;
+}
+
+.login-input-wrap input {
+  width: 100%;
+  min-width: 0;
+  height: 50px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  color: #202020;
+  background: transparent;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.login-input-wrap input::placeholder {
+  color: #a3a3aa;
+}
+
+/* =========================================
+   MOSTRA / NASCONDI PASSWORD
+========================================= */
+
+.password-toggle {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  padding: 7px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #99999f;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.password-toggle:hover {
+  color: #e0001b;
+  background: #fff0f2;
+}
+
+/* =========================================
+   PULSANTE ACCEDI
+========================================= */
+
+.login-submit {
+  min-height: 53px;
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px 18px;
+
+  border: 1px solid #c90019;
+  border-radius: 13px;
+
+  color: #ffffff;
+  background: linear-gradient(180deg, #ed001e 0%, #d00019 100%);
+
+  box-shadow:
+    0 4px 0 #a90015,
+    0 6px 12px rgba(224, 0, 27, 0.17);
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.login-submit:hover {
+  background: linear-gradient(180deg, #f01934 0%, #bd0017 100%);
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 6px 0 #a90015,
+    0 9px 15px rgba(224, 0, 27, 0.2);
+}
+
+.login-submit:active {
+  transform: translateY(3px);
+
+  box-shadow:
+    0 1px 0 #a90015,
+    0 3px 6px rgba(224, 0, 27, 0.12);
+}
+
+.login-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+  transform: none;
+}
+
+/* =========================================
+   MESSAGGIO DI ERRORE
+========================================= */
+
+.login-error {
+  margin: 4px 0 0;
+  padding: 11px 13px;
+
+  border: 1px solid #ffd1d6;
+  border-radius: 10px;
+
+  color: #c90019;
+  background: #fff2f3;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 480px) {
+  .login-form {
+    gap: 8px;
+  }
+
+  .login-form label {
+    margin-top: 10px;
+    font-size: 13px;
+  }
+
+  .login-input-wrap {
+    min-height: 52px;
+    padding: 0 12px;
+    border-radius: 12px;
+  }
+
+  .login-input-wrap input {
+    height: 48px;
+    font-size: 16px;
+  }
+
+  .login-submit {
+    min-height: 52px;
+    margin-top: 17px;
+    border-radius: 12px;
+  }
+}

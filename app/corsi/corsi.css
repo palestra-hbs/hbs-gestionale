@@ -1,0 +1,1194 @@
+
+/* =========================================
+   PAGINA CORSI - HBS
+========================================= */
+
+.corsi-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  max-width: 1550px;
+  margin: 0 auto;
+  padding: 8px 12px 30px;
+  box-sizing: border-box;
+  color: #202020;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.corsi-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 24px;
+  background: #ffffff;
+  border: 2px solid #e1e1e1;
+  border-left: 6px solid #e0001b;
+  border-radius: 13px;
+}
+
+.corsi-header-main {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  min-width: 0;
+}
+
+.corsi-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 76px;
+  height: 76px;
+  padding: 5px;
+  background: #ffffff;
+  border: 2px solid #e5e5e5;
+  border-radius: 12px;
+}
+
+.corsi-brand img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.corsi-header-text {
+  min-width: 0;
+}
+
+.page-kicker {
+  margin: 0;
+  color: #e0001b;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 1.3px;
+}
+
+.corsi-header h2 {
+  margin: 6px 0;
+  color: #202020;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.page-description {
+  margin: 7px 0 0;
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.corsi-header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.corsi-dashboard-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 43px;
+  padding: 0 16px;
+  color: #202020;
+  background: #ffffff;
+  border: 2px solid #d8d8d8;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 750;
+  transition: 0.2s ease;
+}
+
+.corsi-dashboard-button:hover {
+  color: #e0001b;
+  background: #fff5f6;
+  border-color: #e0001b;
+}
+
+/* =========================================
+   PULSANTI
+========================================= */
+
+.corsi-primary-button,
+.corsi-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 43px;
+  padding: 0 17px;
+  border: 2px solid transparent;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+  white-space: nowrap;
+}
+
+.corsi-primary-button {
+  color: #ffffff;
+  background: #e0001b;
+  border-color: #e0001b;
+}
+
+.corsi-primary-button:hover {
+  background: #bd0017;
+  border-color: #bd0017;
+  transform: translateY(-1px);
+}
+
+.corsi-primary-button:disabled,
+.corsi-secondary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.corsi-secondary-button {
+  color: #202020;
+  background: #f3f4f6;
+  border-color: #d8dadd;
+}
+
+.corsi-secondary-button:hover {
+  background: #e5e7eb;
+}
+
+/* =========================================
+   RIEPILOGO
+========================================= */
+
+.corsi-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.corsi-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  padding: 20px 22px;
+  background: #ffffff;
+  border: 2px solid #e1e1e1;
+  border-radius: 12px;
+  transition: 0.2s ease;
+}
+
+.corsi-summary-card:hover {
+  border-color: #e0001b;
+  transform: translateY(-2px);
+}
+
+.corsi-summary-card span {
+  display: block;
+  margin-bottom: 5px;
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.corsi-summary-card strong {
+  color: #202020;
+  font-size: 27px;
+  font-weight: 850;
+  line-height: 1;
+}
+
+.corsi-summary-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 47px;
+  height: 47px;
+  color: #e0001b;
+  background: #fff0f2;
+  border: 1px solid #ffd1d7;
+  border-radius: 11px;
+}
+
+.corsi-summary-icon.attivi {
+  color: #16834a;
+  background: #e8f7ee;
+  border-color: #c5ebd2;
+}
+
+.corsi-summary-icon.non-attivi {
+  color: #bd641c;
+  background: #fff3e8;
+  border-color: #f5dcc4;
+}
+
+/* =========================================
+   MESSAGGI
+========================================= */
+
+.corsi-message {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.corsi-message.success {
+  color: #166534;
+  background: #e8f7ee;
+  border: 2px solid #bbebca;
+}
+
+.corsi-message.error {
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 2px solid #fecaca;
+}
+
+.corsi-message button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 3px;
+  color: inherit;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* =========================================
+   CONTENUTO PRINCIPALE
+========================================= */
+
+.corsi-content {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 13px;
+}
+
+/* =========================================
+   RICERCA E FILTRI
+========================================= */
+
+.corsi-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 19px 21px;
+  background: #fafafa;
+  border-bottom: 2px solid #e5e5e5;
+}
+
+.corsi-search {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  max-width: 480px;
+  height: 44px;
+  padding: 0 13px;
+  color: #777777;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 9px;
+  transition: 0.2s ease;
+}
+
+.corsi-search:focus-within {
+  border-color: #e0001b;
+  box-shadow: 0 0 0 3px rgba(224, 0, 27, 0.08);
+}
+
+.corsi-search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #202020;
+  font-size: 13px;
+}
+
+.corsi-search input::placeholder {
+  color: #9ca3af;
+}
+
+.corsi-toolbar select {
+  min-width: 190px;
+  height: 44px;
+  padding: 0 12px;
+  color: #202020;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 9px;
+  outline: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.corsi-toolbar select:focus {
+  border-color: #e0001b;
+}
+
+/* =========================================
+   TABELLA
+========================================= */
+
+.corsi-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #b8b8b8 #f1f1f1;
+}
+
+.corsi-table-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.corsi-table-wrapper::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.corsi-table-wrapper::-webkit-scrollbar-thumb {
+  background: #b8b8b8;
+  border-radius: 10px;
+}
+
+.corsi-table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.corsi-table th {
+  padding: 15px 16px;
+  color: #444444;
+  background: #f3f4f6;
+  border-bottom: 2px solid #dedede;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 0.7px;
+  white-space: nowrap;
+}
+
+.corsi-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e9e9e9;
+  color: #444444;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.corsi-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.corsi-table tbody tr:hover {
+  background: #fff8f8;
+}
+
+.corso-nome {
+  color: #202020;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.corso-orario,
+.corso-validita {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.corso-orario strong {
+  color: #202020;
+  font-weight: 750;
+}
+
+.corso-orario span,
+.corso-validita span {
+  color: #737373;
+  font-size: 11px;
+}
+
+/* =========================================
+   STATO CORSO
+========================================= */
+
+.corso-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 11px;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.corso-status.active {
+  color: #16834a;
+  background: #e8f7ee;
+  border-color: #c5ebd2;
+}
+
+.corso-status.inactive {
+  color: #bd641c;
+  background: #fff3e8;
+  border-color: #f5dcc4;
+}
+
+/* =========================================
+   AZIONI TABELLA
+========================================= */
+
+.corso-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.corso-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.corso-action.edit {
+  color: #2563eb;
+  background: #eff6ff;
+  border-color: #dbeafe;
+}
+
+.corso-action.edit:hover {
+  background: #dbeafe;
+}
+
+.corso-action.disable {
+  color: #e0001b;
+  background: #fff0f2;
+  border-color: #ffd1d7;
+}
+
+.corso-action.disable:hover {
+  background: #ffe0e4;
+}
+
+.corso-action.enable {
+  color: #16834a;
+  background: #e8f7ee;
+  border-color: #c5ebd2;
+}
+
+.corso-action.enable:hover {
+  background: #d3f0de;
+}
+
+/* =========================================
+   STATO VUOTO E CARICAMENTO
+========================================= */
+
+.corsi-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  min-height: 280px;
+  padding: 40px 22px;
+  color: #9ca3af;
+  text-align: center;
+}
+
+.corsi-empty h3 {
+  margin: 5px 0 0;
+  color: #202020;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.corsi-empty p {
+  max-width: 400px;
+  margin: 0 0 8px;
+  color: #737373;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   MODALE
+========================================= */
+
+.corsi-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(20, 20, 20, 0.65);
+  backdrop-filter: blur(4px);
+}
+
+.corsi-modal {
+  width: 100%;
+  max-width: 700px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 27px;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-top: 5px solid #e0001b;
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
+}
+
+.corsi-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+  padding-bottom: 17px;
+  border-bottom: 2px solid #eeeeee;
+}
+
+.corsi-modal-header h3 {
+  margin: 7px 0 0;
+  color: #202020;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.corsi-modal-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 37px;
+  height: 37px;
+  color: #555555;
+  background: #f3f4f6;
+  border: 1px solid #dedede;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.corsi-modal-close:hover {
+  color: #e0001b;
+  background: #fff0f2;
+  border-color: #e0001b;
+}
+
+/* =========================================
+   FORM
+========================================= */
+
+.corsi-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.corsi-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  color: #333333;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.corsi-form-grid input,
+.corsi-form-grid select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 12px;
+  color: #202020;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 400;
+  box-sizing: border-box;
+  transition: 0.2s ease;
+}
+
+.corsi-form-grid input:focus,
+.corsi-form-grid select:focus {
+  border-color: #e0001b;
+  box-shadow: 0 0 0 3px rgba(224, 0, 27, 0.08);
+}
+
+.corsi-form-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+.corsi-time-group {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+  min-width: 0;
+}
+
+.corsi-time-group label {
+  min-width: 0;
+}
+
+.corsi-field-hint {
+  color: #858585;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.corsi-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 27px;
+  padding-top: 19px;
+  border-top: 2px solid #eeeeee;
+}
+
+/* =========================================
+   PREREQUISITI
+========================================= */
+
+.corsi-prerequisiti {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+  padding: 25px 12px;
+  color: #777777;
+  text-align: center;
+}
+
+.corsi-prerequisiti > svg {
+  color: #e0001b;
+}
+
+.corsi-prerequisiti h4 {
+  margin: 0;
+  color: #202020;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.corsi-prerequisiti p {
+  max-width: 460px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   ANIMAZIONE
+========================================= */
+
+.corsi-loader {
+  animation: corsi-spin 1s linear infinite;
+}
+
+@keyframes corsi-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   DESKTOP - SCHERMI GRANDI
+========================================= */
+
+@media (min-width: 1500px) {
+  .corsi-page {
+    max-width: 1650px;
+    gap: 27px;
+    padding: 10px 18px 35px;
+  }
+
+  .corsi-header {
+    padding: 25px 30px;
+  }
+
+  .corsi-header h2 {
+    font-size: 30px;
+  }
+
+  .corsi-summary-card {
+    padding: 23px 25px;
+  }
+
+  .corsi-table th,
+  .corsi-table td {
+    padding: 17px 19px;
+  }
+}
+
+/* =========================================
+   LAPTOP E TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .corsi-page {
+    gap: 19px;
+    padding: 5px 6px 25px;
+  }
+
+  .corsi-header {
+    padding: 19px;
+  }
+
+  .corsi-header h2 {
+    font-size: 25px;
+  }
+
+  .corsi-brand {
+    width: 66px;
+    height: 66px;
+  }
+
+  .corsi-summary {
+    gap: 12px;
+  }
+
+  .corsi-summary-card {
+    gap: 11px;
+    padding: 16px;
+  }
+
+  .corsi-summary-icon {
+    width: 41px;
+    height: 41px;
+  }
+
+  .corsi-summary-card strong {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 850px) {
+  .corsi-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .corsi-header-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .corsi-summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .corsi-summary-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .corsi-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .corsi-search {
+    max-width: none;
+  }
+
+  .corsi-toolbar select {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   SMARTPHONE
+========================================= */
+
+@media (max-width: 600px) {
+  .corsi-page {
+    gap: 16px;
+    padding: 2px 0 20px;
+  }
+
+  .corsi-header {
+    gap: 16px;
+    padding: 15px;
+    border-left-width: 5px;
+  }
+
+  .corsi-header-main {
+    align-items: center;
+    gap: 12px;
+  }
+
+  .corsi-brand {
+    width: 53px;
+    height: 53px;
+    padding: 3px;
+    border-radius: 9px;
+  }
+
+  .page-kicker {
+    font-size: 9px;
+    letter-spacing: 0.9px;
+  }
+
+  .corsi-header h2 {
+    margin: 5px 0;
+    font-size: 21px;
+  }
+
+  .page-description {
+    margin-top: 5px;
+    font-size: 11px;
+    line-height: 1.45;
+  }
+
+  .corsi-header-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .corsi-dashboard-button,
+  .corsi-primary-button,
+  .corsi-secondary-button {
+    min-height: 41px;
+    padding: 0 10px;
+    gap: 6px;
+    font-size: 11px;
+  }
+
+  .corsi-summary {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .corsi-summary-card {
+    align-items: center;
+    flex-direction: row;
+    gap: 13px;
+    padding: 13px 15px;
+  }
+
+  .corsi-summary-icon {
+    width: 39px;
+    height: 39px;
+  }
+
+  .corsi-summary-card span {
+    margin-bottom: 4px;
+    font-size: 11px;
+  }
+
+  .corsi-summary-card strong {
+    font-size: 22px;
+  }
+
+  .corsi-toolbar {
+    gap: 10px;
+    padding: 13px;
+  }
+
+  .corsi-search,
+  .corsi-toolbar select {
+    height: 42px;
+    min-height: 42px;
+    font-size: 12px;
+  }
+
+  .corsi-table {
+    min-width: 900px;
+  }
+
+  .corsi-table th {
+    padding: 12px;
+    font-size: 9px;
+  }
+
+  .corsi-table td {
+    padding: 13px 12px;
+    font-size: 11px;
+  }
+
+  .corsi-empty {
+    min-height: 230px;
+    padding: 28px 15px;
+  }
+
+  .corsi-empty h3 {
+    font-size: 16px;
+  }
+
+  .corsi-empty p {
+    font-size: 12px;
+  }
+
+  .corsi-message {
+    padding: 11px;
+    font-size: 11px;
+  }
+
+  .corsi-modal-overlay {
+    align-items: flex-start;
+    overflow-y: auto;
+    padding: 12px;
+  }
+
+  .corsi-modal {
+    max-height: none;
+    margin: auto 0;
+    padding: 18px;
+    border-radius: 11px;
+  }
+
+  .corsi-modal-header {
+    margin-bottom: 19px;
+    padding-bottom: 14px;
+  }
+
+  .corsi-modal-header h3 {
+    font-size: 19px;
+  }
+
+  .corsi-form-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .corsi-form-grid .full-width {
+    grid-column: auto;
+  }
+
+  .corsi-time-group {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .corsi-form-grid label {
+    font-size: 11px;
+  }
+
+  .corsi-form-grid input,
+  .corsi-form-grid select {
+    min-height: 43px;
+    padding: 9px;
+    font-size: 12px;
+  }
+
+  .corsi-modal-footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 21px;
+  }
+
+  .corsi-modal-footer button {
+    width: 100%;
+    white-space: normal;
+  }
+}
+
+/* =========================================
+   SMARTPHONE PICCOLI
+========================================= */
+
+@media (max-width: 380px) {
+  .corsi-header {
+    padding: 12px;
+  }
+
+  .corsi-brand {
+    width: 45px;
+    height: 45px;
+  }
+
+  .corsi-header h2 {
+    font-size: 19px;
+  }
+
+  .corsi-header-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .corsi-dashboard-button,
+  .corsi-header-actions .corsi-primary-button {
+    width: 100%;
+  }
+
+  .corsi-time-group {
+    grid-template-columns: 1fr;
+  }
+
+  .corsi-modal-footer {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
+   CORSI RAGGRUPPATI PER GIORNO
+========================================================= */
+
+.corsi-giorni-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.corsi-giorno-group {
+  width: 100%;
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.corsi-giorno-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 17px 20px;
+  background: #f7f7f7;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.corsi-giorno-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #e0001b;
+}
+
+.corsi-giorno-title h3 {
+  margin: 0;
+  color: #202020;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.corsi-giorno-count {
+  padding: 5px 11px;
+  border-radius: 20px;
+  background: #fff0f1;
+  color: #e0001b;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.corsi-giorno-group .corsi-table-wrapper {
+  border: 0;
+  border-radius: 0;
+  margin: 0;
+}
+
+.corsi-giorno-group .corsi-table {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .corsi-giorni-groups {
+    gap: 17px;
+  }
+
+  .corsi-giorno-heading {
+    padding: 14px;
+  }
+
+  .corsi-giorno-title h3 {
+    font-size: 15px;
+  }
+
+  .corsi-giorno-group .corsi-table-wrapper {
+    overflow-x: auto;
+  }
+}
+.corso-action.delete {
+  color: #e0001b;
+  background: #fff0f1;
+  border: 1px solid #ffd1d5;
+}
+
+.corso-action.delete:hover {
+  color: #ffffff;
+  background: #e0001b;
+  border-color: #e0001b;
+}
+
+.corso-action.delete:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.corsi-filter-name {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 190px;
+  padding: 0 12px;
+  border: 1px solid #e1e3e8;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #666666;
+}
+
+.corsi-filter-name select {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 4px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #202020;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .corsi-filter-name {
+    width: 100%;
+  }
+}

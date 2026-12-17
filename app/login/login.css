@@ -1,0 +1,161 @@
+
+/* =====================================
+   LOGIN HBS - SFONDO
+===================================== */
+
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 18px;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(circle at 50% 45%, rgba(224, 0, 27, 0.22), transparent 38%),
+    linear-gradient(135deg, #202020 0%, #343434 50%, #171717 100%);
+}
+
+/* =====================================
+   RIQUADRO LOGIN
+===================================== */
+
+.login-panel {
+  width: 100%;
+  max-width: 390px;
+  margin: auto;
+  padding: 27px 32px;
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 3px solid #e0001b;
+  border-radius: 20px;
+
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* NASCONDE LA VECCHIA GRAFICA */
+
+.login-brand,
+.login-aside {
+  display: none !important;
+}
+
+/* =====================================
+   LOGO
+===================================== */
+
+.login-form-container {
+  width: 100%;
+}
+
+.login-form-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 17px;
+}
+
+.login-form-logo img {
+  display: block;
+  width: 145px;
+  max-width: 70%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* =====================================
+   TITOLO
+===================================== */
+
+.login-intro {
+  text-align: center;
+}
+
+.login-intro h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 0 7px;
+
+  color: #202020;
+  font-family: Manrope, sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.login-intro h2::before,
+.login-intro h2::after {
+  content: "";
+  display: block;
+  width: 27px;
+  height: 3px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #e0001b;
+}
+
+.login-intro p {
+  margin: 0 0 18px;
+  color: #77777d;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.login-footer {
+  margin-top: 20px;
+  color: #99999f;
+  font-size: 10px;
+  text-align: center;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 480px) {
+  .login-page {
+    padding: 20px 16px;
+  }
+
+  .login-panel {
+    max-width: 360px;
+    padding: 25px 22px;
+    border-width: 2px;
+    border-radius: 17px;
+  }
+
+  .login-form-logo {
+    margin-bottom: 15px;
+  }
+
+  .login-form-logo img {
+    width: 130px;
+  }
+
+  .login-intro h2 {
+    font-size: 23px;
+    gap: 9px;
+  }
+
+  .login-intro h2::before,
+  .login-intro h2::after {
+    width: 22px;
+  }
+
+  .login-intro p {
+    margin-bottom: 15px;
+  }
+
+  .login-footer {
+    margin-top: 17px;
+  }
+}

@@ -1,0 +1,1479 @@
+
+/* =========================================================
+   CALENDARIO HBS - STILE GENERALE
+========================================================= */
+
+.calendario-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+  max-width: 1550px;
+  margin: 0 auto;
+  padding: 8px 10px 30px;
+  box-sizing: border-box;
+  color: #202020;
+}
+
+.calendario-page *,
+.calendario-page *::before,
+.calendario-page *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.calendario-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 20px 22px;
+  background: #ffffff;
+  border: 2px solid #e3e3e3;
+  border-left: 5px solid #E0001B;
+  border-radius: 12px;
+}
+
+.calendario-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-width: 0;
+}
+
+.calendario-header-brand img {
+  display: block;
+  width: 82px;
+  height: 82px;
+  flex-shrink: 0;
+  object-fit: contain;
+  border-radius: 9px;
+}
+
+.calendario-kicker {
+  margin: 0;
+  color: #E0001B;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.calendario-header h2 {
+  margin: 5px 0;
+  color: #202020;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.calendario-header p:not(.calendario-kicker) {
+  margin: 6px 0 0;
+  color: #777777;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.calendario-header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* =========================================================
+   PULSANTI
+========================================================= */
+
+.cal-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 16px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.cal-btn.primary {
+  color: #ffffff;
+  background: #E0001B;
+  border-color: #E0001B;
+}
+
+.cal-btn.primary:hover {
+  background: #bd0017;
+  border-color: #bd0017;
+}
+
+.cal-btn.secondary {
+  color: #202020;
+  background: #ffffff;
+  border-color: #d7d7d7;
+}
+
+.cal-btn.secondary:hover {
+  color: #E0001B;
+  background: #fff5f6;
+  border-color: #E0001B;
+}
+
+.cal-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =========================================================
+   MESSAGGI
+========================================================= */
+
+.cal-message {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  border: 2px solid;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.cal-message.success {
+  color: #166534;
+  background: #f0faf3;
+  border-color: #b7dfc2;
+}
+
+.cal-message.error {
+  color: #b91c1c;
+  background: #fff5f5;
+  border-color: #efbaba;
+}
+
+.cal-message button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: inherit;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* =========================================================
+   RIEPILOGO
+========================================================= */
+
+.cal-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.cal-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  padding: 17px;
+  color: #E0001B;
+  background: #ffffff;
+  border: 2px solid #e4e4e4;
+  border-radius: 10px;
+  transition: border-color 0.2s ease;
+}
+
+.cal-summary-card:hover {
+  border-color: #E0001B;
+}
+
+.cal-summary-card > svg {
+  flex-shrink: 0;
+}
+
+.cal-summary-card span {
+  display: block;
+  margin-bottom: 5px;
+  color: #777777;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.cal-summary-card strong {
+  display: block;
+  color: #202020;
+  font-size: 21px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================================
+   CONTENITORE CALENDARIO
+========================================================= */
+
+.calendario-content {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 12px;
+}
+
+/* =========================================================
+   TOOLBAR
+========================================================= */
+
+.calendario-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px 20px;
+  background: #ffffff;
+  border-bottom: 2px solid #e5e5e5;
+}
+
+.calendario-month {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-shrink: 0;
+}
+
+.calendario-month h3 {
+  min-width: 155px;
+  margin: 0;
+  color: #202020;
+  font-size: 18px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.calendario-month button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  color: #202020;
+  background: #f4f4f4;
+  border: 1px solid #dddddd;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.calendario-month button:hover {
+  color: #ffffff;
+  background: #E0001B;
+  border-color: #E0001B;
+}
+
+.calendario-filters {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.calendario-filters select {
+  min-width: 185px;
+  max-width: 260px;
+  height: 41px;
+  padding: 0 11px;
+  color: #333333;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 7px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.calendario-filters select:focus {
+  border-color: #E0001B;
+}
+
+.calendario-filters select:disabled {
+  background: #f3f3f3;
+  cursor: not-allowed;
+}
+
+/* =========================================================
+   AVVISI E CARICAMENTO
+========================================================= */
+
+.cal-filter-hint {
+  padding: 18px 20px;
+  color: #666666;
+  background: #f7f7f7;
+  border-bottom: 1px solid #e4e4e4;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.cal-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+  gap: 12px;
+  color: #777777;
+  font-size: 13px;
+}
+
+.cal-spinner {
+  animation: cal-spin 1s linear infinite;
+}
+
+@keyframes cal-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================================
+   SEZIONI CATEGORIE
+========================================================= */
+
+.cal-category-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 18px;
+}
+
+.cal-category-section {
+  min-width: 0;
+  overflow: hidden;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 11px;
+}
+
+.cal-category-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 19px;
+  background: #f5f5f5;
+  border-bottom: 2px solid #dedede;
+}
+
+.cal-category-heading h3 {
+  margin: 0;
+  color: #202020;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.cal-category-heading span {
+  display: block;
+  margin-top: 5px;
+  color: #777777;
+  font-size: 12px;
+}
+
+.cal-category-heading > strong {
+  color: #E0001B;
+  font-size: 16px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   GRIGLIA CALENDARIO
+========================================================= */
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  width: 100%;
+}
+
+.cal-weekday {
+  padding: 12px 5px;
+  color: #555555;
+  background: #f2f2f2;
+  border-right: 1px solid #dedede;
+  border-bottom: 2px solid #dedede;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.cal-weekday:nth-child(7) {
+  border-right: none;
+}
+
+.cal-day {
+  min-width: 0;
+  min-height: 155px;
+  padding: 9px;
+  background: #ffffff;
+  border-right: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.cal-day:nth-child(7n) {
+  border-right: none;
+}
+
+.cal-day.empty {
+  background: #f8f8f8;
+}
+
+.cal-day-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3px;
+  min-width: 0;
+  margin-bottom: 8px;
+}
+
+.cal-day-heading > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 27px;
+  height: 27px;
+  flex-shrink: 0;
+  color: #333333;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.cal-day-heading .today-number {
+  color: #ffffff;
+  background: #E0001B;
+  border-radius: 50%;
+}
+
+.cal-day-heading > small {
+  min-width: 0;
+  color: #E0001B;
+  font-size: 9px;
+  font-weight: 800;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.cal-day-heading button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  color: #666666;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cal-day-heading button:hover {
+  color: #ffffff;
+  background: #E0001B;
+}
+
+.cal-day-lessons {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* =========================================================
+   SINGOLE LEZIONI
+========================================================= */
+
+.cal-lesson {
+  min-width: 0;
+  padding: 7px;
+  background: #f5f5f5;
+  border: 1px solid #dedede;
+  border-left: 4px solid #777777;
+  border-radius: 6px;
+}
+
+.cal-lesson.programmata {
+  background: #fff7f7;
+  border-left-color: #E0001B;
+}
+
+.cal-lesson.completata {
+  background: #f0f8f2;
+  border-left-color: #29964e;
+}
+
+.cal-lesson.annullata {
+  background: #fff0f0;
+  border: 1px solid #efbaba;
+  border-left: 4px solid #dc2626;
+  opacity: 1;
+}
+
+.cal-lesson.annullata .cal-lesson-main strong,
+.cal-lesson.annullata .cal-lesson-main span,
+.cal-lesson.annullata .cal-lesson-main small {
+  color: #991b1b;
+}
+
+.cal-lesson.annullata .cal-lesson-main span::after {
+  content: " - ANNULLATA";
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.cal-lesson-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  color: #333333;
+  background: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cal-lesson-main strong {
+  color: #202020;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.cal-lesson-main span {
+  overflow: hidden;
+  color: #202020;
+  font-size: 11px;
+  font-weight: 800;
+  text-overflow: ellipsis;
+}
+
+.cal-lesson-main small {
+  overflow: hidden;
+  color: #666666;
+  font-size: 9px;
+  text-overflow: ellipsis;
+}
+
+.cal-lesson-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.cal-lesson-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 23px;
+  color: #555555;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cal-lesson-actions button:hover {
+  color: #ffffff;
+  background: #E0001B;
+  border-color: #E0001B;
+}
+
+.cal-lesson-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cal-no-lessons {
+  display: block;
+  padding: 6px 2px;
+  color: #aaaaaa;
+  font-size: 10px;
+}
+
+/* =========================================================
+   TOTALE CATEGORIA
+========================================================= */
+
+.cal-month-total {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  background: #fff5f6;
+  border: 1px solid #edc4c9;
+  overflow: hidden;
+}
+
+/* Titolo centrato nel riquadro */
+
+.cal-month-total .cal-day-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+/* Contenuto centrato */
+
+.cal-month-total-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  gap: 8px;
+  padding: 12px 8px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.cal-month-total-content strong {
+  display: block;
+  max-width: 100%;
+  color: #E0001B;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.cal-month-total-content small,
+.cal-month-total-content span {
+  display: block;
+  max-width: 100%;
+  color: #777777;
+  font-size: 11px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* =========================================================
+   ORE MENSILI E COMPENSI
+========================================================= */
+
+.cal-monthly-hours-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 18px;
+}
+
+.cal-monthly-rule {
+  min-width: 0;
+  overflow: hidden;
+  padding: 18px;
+  background: #ffffff;
+  border: 2px solid #e1e1e1;
+  border-radius: 10px;
+}
+
+.cal-monthly-rule-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  min-width: 0;
+  margin-bottom: 16px;
+}
+
+.cal-monthly-rule-header > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  flex: 1;
+}
+
+.cal-monthly-rule-header strong {
+  color: #202020;
+  font-size: 15px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.cal-monthly-rule-header span,
+.cal-monthly-rule-header small {
+  color: #777777;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* Riquadro totale categoria compensi */
+
+.cal-monthly-rule-total {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  gap: 5px;
+  padding: 10px 12px;
+  background: #fff5f6;
+  border: 2px solid #edc4c9;
+  border-radius: 9px;
+  text-align: right;
+  overflow: hidden;
+}
+
+.cal-monthly-rule-total span {
+  display: block;
+  max-width: 100%;
+  color: #777777;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.cal-monthly-rule-total strong {
+  display: block;
+  max-width: 100%;
+  color: #E0001B;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.cal-monthly-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e4e4e4;
+  border-radius: 8px;
+}
+
+.cal-monthly-table {
+  width: 100%;
+  min-width: 580px;
+  border-collapse: collapse;
+}
+
+.cal-monthly-table th,
+.cal-monthly-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e8e8e8;
+  text-align: left;
+  font-size: 12px;
+}
+
+.cal-monthly-table th {
+  color: #555555;
+  background: #f4f4f4;
+  font-weight: 800;
+}
+
+.cal-monthly-table td {
+  color: #333333;
+}
+
+.cal-monthly-table td strong {
+  color: #E0001B;
+  font-weight: 800;
+}
+
+.cal-monthly-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.cal-monthly-table tfoot td {
+  background: #f7f7f7;
+  font-weight: 800;
+}
+
+.cal-monthly-table input {
+  width: 105px;
+  min-height: 37px;
+  padding: 8px 10px;
+  color: #202020;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.cal-monthly-table input:focus {
+  outline: none;
+  border-color: #E0001B;
+}
+
+.cal-monthly-summary {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 0 18px;
+  padding: 18px;
+  background: #f7f7f7;
+  border: 2px solid #dedede;
+  border-radius: 10px;
+}
+
+.cal-monthly-summary > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cal-monthly-summary span {
+  color: #777777;
+  font-size: 12px;
+}
+
+.cal-monthly-summary strong {
+  color: #202020;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.cal-monthly-save {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 16px 18px 18px;
+}
+
+.cal-monthly-save > span {
+  color: #a45b12;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================================================
+   MODALI
+========================================================= */
+
+.cal-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(20, 20, 20, 0.65);
+  backdrop-filter: blur(3px);
+}
+
+.cal-modal {
+  width: 100%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-top: 5px solid #E0001B;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.cal-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.cal-modal-header h3 {
+  margin: 6px 0 0;
+  color: #202020;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.cal-modal-header p {
+  margin: 7px 0 0;
+  color: #777777;
+  font-size: 12px;
+}
+
+.cal-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  color: #555555;
+  background: #f3f3f3;
+  border: 1px solid #dedede;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.cal-close:hover {
+  color: #ffffff;
+  background: #E0001B;
+  border-color: #E0001B;
+}
+
+/* =========================================================
+   FORM MODALE
+========================================================= */
+
+.cal-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.cal-form-grid label,
+.cal-time-fields label,
+.cal-attendance-section label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  color: #333333;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.cal-form-grid .full {
+  grid-column: 1 / -1;
+}
+
+.cal-form-grid input,
+.cal-form-grid select,
+.cal-form-grid textarea,
+.cal-attendance-section input,
+.cal-attendance-section select,
+.cal-attendance-section textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 11px;
+  color: #202020;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-radius: 7px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.cal-form-grid input,
+.cal-form-grid select,
+.cal-attendance-section input,
+.cal-attendance-section select {
+  min-height: 41px;
+}
+
+.cal-form-grid input:focus,
+.cal-form-grid select:focus,
+.cal-form-grid textarea:focus,
+.cal-attendance-section input:focus,
+.cal-attendance-section select:focus,
+.cal-attendance-section textarea:focus {
+  border-color: #E0001B;
+}
+
+.cal-form-grid textarea,
+.cal-attendance-section textarea {
+  resize: vertical;
+}
+
+.cal-time-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+/* =========================================================
+   PRESENZE
+========================================================= */
+
+.cal-attendance-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 18px;
+  padding: 17px;
+  background: #f7f7f7;
+  border: 2px solid #e1e1e1;
+  border-radius: 9px;
+}
+
+.cal-attendance-section h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding-bottom: 10px;
+  color: #202020;
+  border-bottom: 1px solid #dedede;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.cal-attendance-section h4 svg {
+  color: #E0001B;
+  flex-shrink: 0;
+}
+
+.cal-attendance-section label {
+  max-width: 100%;
+}
+
+.cal-field-note {
+  margin: 0;
+  color: #777777;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* =========================================================
+   FOOTER MODALE
+========================================================= */
+
+.cal-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 23px;
+  padding-top: 17px;
+  border-top: 2px solid #eeeeee;
+}
+
+/* =========================================================
+   INDICATORE OPERAZIONI
+========================================================= */
+
+.cal-operation-indicator {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  max-width: calc(100vw - 32px);
+  padding: 13px 17px;
+  color: #202020;
+  background: #ffffff;
+  border: 2px solid #dedede;
+  border-left: 4px solid #E0001B;
+  border-radius: 9px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.12);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================================================
+   MONITOR AMPI
+========================================================= */
+
+@media (min-width: 1600px) {
+  .calendario-page {
+    max-width: 1650px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .cal-day {
+    min-height: 170px;
+    padding: 11px;
+  }
+}
+
+/* =========================================================
+   TABLET E PORTATILI
+========================================================= */
+
+@media (max-width: 1100px) {
+  .calendario-page {
+    gap: 18px;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .calendario-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .calendario-header-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .cal-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .calendario-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .calendario-filters {
+    width: 100%;
+  }
+
+  .calendario-filters select {
+    flex: 1;
+    max-width: none;
+    min-width: 0;
+  }
+
+  .cal-day {
+    min-height: 135px;
+    padding: 7px;
+  }
+
+  .cal-category-groups {
+    padding: 14px;
+  }
+}
+
+/* =========================================================
+   TABLET PICCOLI E SMARTPHONE
+========================================================= */
+
+@media (max-width: 760px) {
+  .calendario-page {
+    gap: 15px;
+    padding: 4px 2px 24px;
+  }
+
+  .calendario-header {
+    gap: 15px;
+    padding: 16px;
+  }
+
+  .calendario-header-brand {
+    gap: 12px;
+  }
+
+  .calendario-header-brand img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .calendario-header h2 {
+    font-size: 23px;
+  }
+
+  .calendario-header-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .calendario-header-actions .cal-btn {
+    width: 100%;
+    padding: 0 10px;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .cal-summary {
+    gap: 9px;
+  }
+
+  .cal-summary-card {
+    gap: 9px;
+    padding: 13px;
+  }
+
+  .cal-summary-card strong {
+    font-size: 18px;
+  }
+
+  .cal-summary-card span {
+    font-size: 10px;
+  }
+
+  .calendario-toolbar {
+    padding: 14px;
+  }
+
+  .calendario-month {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .calendario-month h3 {
+    font-size: 17px;
+  }
+
+  .calendario-filters {
+    flex-direction: column;
+  }
+
+  .calendario-filters select {
+    width: 100%;
+    max-width: none;
+  }
+
+  .cal-category-groups {
+    gap: 17px;
+    padding: 11px;
+  }
+
+  .cal-category-heading {
+    padding: 13px;
+  }
+
+  .cal-category-section .cal-grid {
+    min-width: 850px;
+  }
+
+  .cal-category-section {
+    overflow-x: auto;
+  }
+
+  .cal-monthly-hours-list {
+    padding: 12px;
+  }
+
+  .cal-monthly-rule {
+    padding: 13px;
+  }
+
+  .cal-monthly-rule-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .cal-monthly-rule-total {
+    align-items: flex-start;
+    width: fit-content;
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .cal-monthly-summary {
+    flex-direction: column;
+    margin: 0 12px;
+    padding: 14px;
+  }
+
+  .cal-monthly-save {
+    margin: 14px 12px;
+  }
+
+  .cal-modal {
+    padding: 19px;
+  }
+}
+
+/* =========================================================
+   SMARTPHONE
+========================================================= */
+
+@media (max-width: 520px) {
+  .calendario-header-brand {
+    align-items: flex-start;
+  }
+
+  .calendario-header-brand img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .calendario-header h2 {
+    font-size: 20px;
+  }
+
+  .calendario-header p:not(.calendario-kicker) {
+    font-size: 11px;
+  }
+
+  .calendario-kicker {
+    font-size: 9px;
+  }
+
+  .cal-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cal-summary-card {
+    min-height: 77px;
+    padding: 10px;
+  }
+
+  .cal-summary-card > svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .cal-summary-card strong {
+    font-size: 16px;
+  }
+
+  .cal-summary-card span {
+    font-size: 9px;
+  }
+
+  .calendario-header-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .cal-btn {
+    min-height: 40px;
+    font-size: 11px;
+  }
+
+  .cal-category-heading h3 {
+    font-size: 14px;
+  }
+
+  .cal-category-heading span {
+    font-size: 10px;
+  }
+
+  .cal-monthly-rule-total {
+    padding: 9px 11px;
+  }
+
+  .cal-monthly-rule-total span {
+    font-size: 10px;
+  }
+
+  .cal-monthly-rule-total strong {
+    font-size: 17px;
+  }
+
+  .cal-monthly-table th,
+  .cal-monthly-table td {
+    padding: 10px;
+    font-size: 11px;
+  }
+
+  .cal-form-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .cal-form-grid .full {
+    grid-column: auto;
+  }
+
+  .cal-time-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cal-modal-overlay {
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .cal-modal {
+    max-height: 94vh;
+    padding: 16px;
+  }
+
+  .cal-modal-header h3 {
+    font-size: 18px;
+  }
+
+  .cal-attendance-section {
+    padding: 13px;
+  }
+
+  .cal-modal-footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cal-modal-footer .cal-btn {
+    width: 100%;
+    white-space: normal;
+  }
+
+  .cal-operation-indicator {
+    right: 12px;
+    bottom: 12px;
+    font-size: 11px;
+  }
+}
+
+/* =========================================================
+   SMARTPHONE MOLTO PICCOLI
+========================================================= */
+
+@media (max-width: 360px) {
+  .calendario-header {
+    padding: 12px;
+  }
+
+  .calendario-header-brand img {
+    width: 46px;
+    height: 46px;
+  }
+
+  .calendario-header h2 {
+    font-size: 18px;
+  }
+
+  .cal-summary-card {
+    gap: 6px;
+    padding: 9px;
+  }
+
+  .cal-summary-card strong {
+    font-size: 14px;
+  }
+
+  .cal-summary-card span {
+    font-size: 9px;
+  }
+
+  .cal-time-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .cal-modal-footer {
+    grid-template-columns: 1fr;
+  }
+
+  .cal-monthly-rule-total {
+    width: 100%;
+    align-items: flex-start;
+  }
+}

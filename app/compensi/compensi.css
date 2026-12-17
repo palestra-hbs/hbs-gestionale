@@ -1,0 +1,1521 @@
+.comp-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  max-width: 1550px;
+  margin: 0 auto;
+  padding: 4px 12px 30px;
+  color: #202020;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   HEADER HBS
+========================================================= */
+
+.comp-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+  padding: 18px 20px;
+  background: #fff;
+  border: 2px solid #dedede;
+  border-left: 5px solid #E0001B;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.comp-page-brand {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  gap: 17px;
+  min-width: 0;
+}
+
+.comp-page-brand img {
+  display: block;
+  flex: 0 0 76px;
+  width: 76px;
+  height: 76px;
+  padding: 5px;
+  object-fit: contain;
+  object-position: center;
+  background: #fff;
+  border: 2px solid #e5e5e5;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.comp-page-brand > div {
+  min-width: 0;
+}
+
+.comp-eyebrow {
+  display: block;
+  margin: 0 0 6px;
+  color: #E0001B;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.comp-page-header h1 {
+  margin: 5px 0 7px;
+  color: #202020;
+  font-size: 25px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.comp-page-header p {
+  max-width: 600px;
+  margin: 0;
+  color: #777;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.comp-header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+/* =========================================================
+   PULSANTI
+========================================================= */
+
+.comp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 42px;
+  padding: 0 17px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+  box-sizing: border-box;
+}
+
+.comp-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.comp-btn-primary {
+  background: #E0001B;
+  color: #fff;
+}
+
+.comp-btn-primary:hover:not(:disabled) {
+  background: #bd0017;
+}
+
+.comp-btn-secondary {
+  background: #fff;
+  border-color: #dedede;
+  color: #333;
+}
+
+.comp-btn-secondary:hover {
+  background: #f5f5f5;
+  border-color: #c9c9c9;
+}
+
+/* Pulsanti specifici dell'header */
+
+.comp-header-actions .comp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 15px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease,
+    transform 0.2s ease;
+  box-sizing: border-box;
+}
+
+.comp-header-actions .comp-btn-primary {
+  color: #fff;
+  background: #E0001B;
+  border: 2px solid #E0001B;
+  box-shadow: 0 3px 8px rgba(224, 0, 27, 0.13);
+}
+
+.comp-header-actions .comp-btn-primary:hover:not(:disabled) {
+  background: #bd0017;
+  border-color: #bd0017;
+  transform: translateY(-1px);
+}
+
+.comp-header-actions .comp-btn-secondary {
+  color: #292929;
+  background: #fff;
+  border: 2px solid #d5d5d5;
+}
+
+.comp-header-actions .comp-btn-secondary:hover {
+  color: #E0001B;
+  background: #fff6f7;
+  border-color: #E0001B;
+}
+
+.comp-header-actions .comp-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =========================================================
+   PERIODO
+========================================================= */
+
+.comp-periodo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px 19px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+}
+
+.comp-periodo-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #555;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.comp-periodo-label svg {
+  color: #E0001B;
+}
+
+.comp-periodo-controls {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.comp-periodo-controls strong {
+  min-width: 150px;
+  text-align: center;
+  color: #202020;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.comp-periodo-controls button {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid #dedede;
+  border-radius: 7px;
+  background: #fff;
+  color: #333;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.comp-periodo-controls button:hover {
+  background: #fff0f1;
+  border-color: #E0001B;
+  color: #E0001B;
+}
+
+/* =========================================================
+   RIEPILOGO
+========================================================= */
+
+.comp-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.comp-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 112px;
+  padding: 19px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  transition: 0.2s ease;
+}
+
+.comp-summary-card:hover {
+  border-color: #d3d3d3;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.035);
+}
+
+.comp-summary-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 43px;
+  width: 43px;
+  height: 43px;
+  border-radius: 9px;
+}
+
+.comp-summary-icon.blue {
+  color: #E0001B;
+  background: #fff0f1;
+}
+
+.comp-summary-icon.green {
+  color: #16834a;
+  background: #eaf7ef;
+}
+
+.comp-summary-icon.orange {
+  color: #c16a16;
+  background: #fff4e5;
+}
+
+.comp-summary-icon.violet {
+  color: #7653b8;
+  background: #f1ebff;
+}
+
+.comp-summary-card > div:last-child {
+  min-width: 0;
+}
+
+.comp-summary-card span {
+  display: block;
+  margin-bottom: 5px;
+  color: #777;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.comp-summary-card strong {
+  display: block;
+  color: #202020;
+  font-size: 22px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.comp-summary-card small {
+  display: block;
+  margin-top: 5px;
+  color: #999;
+  font-size: 11px;
+}
+
+/* =========================================================
+   CONTENUTO PRINCIPALE
+========================================================= */
+
+.comp-content {
+  min-width: 0;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+}
+
+.comp-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.comp-section-heading h2 {
+  margin: 0;
+  color: #202020;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.comp-section-heading p {
+  margin: 6px 0 0;
+  color: #888;
+  font-size: 12px;
+}
+
+.comp-count {
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #fff0f1;
+  color: #c00018;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   TABELLA
+========================================================= */
+
+.comp-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.comp-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.comp-table th {
+  padding: 13px 12px;
+  border-bottom: 2px solid #e5e5e5;
+  color: #777;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.comp-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #ededed;
+  color: #444;
+  font-size: 13px;
+}
+
+.comp-main-row {
+  transition: background 0.2s ease;
+}
+
+.comp-main-row:hover {
+  background: #fffafa;
+}
+
+.comp-person {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 180px;
+}
+
+.comp-avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #fff0f1;
+  color: #E0001B;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.comp-person strong {
+  display: block;
+  color: #252525;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.comp-person small {
+  display: block;
+  margin-top: 4px;
+  color: #999;
+  font-size: 10px;
+}
+
+.comp-money {
+  color: #26354a;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.comp-green {
+  color: #16834a !important;
+}
+
+.comp-orange {
+  color: #d97706 !important;
+}
+
+/* =========================================================
+   STATO PAGAMENTO
+========================================================= */
+
+.comp-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.comp-status.pagato {
+  background: #e8f7ed;
+  color: #16834a;
+}
+
+.comp-status.parzialmente_pagato {
+  background: #fff4df;
+  color: #a76612;
+}
+
+.comp-status.da_pagare {
+  background: #fff0ef;
+  color: #c4473e;
+}
+
+/* =========================================================
+   AZIONI RIGA
+========================================================= */
+
+.comp-row-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.comp-pay-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 10px;
+  border: 1px solid #efb8bf;
+  border-radius: 7px;
+  background: #fff4f5;
+  color: #c00018;
+  font-size: 11px;
+  font-weight: 750;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.comp-pay-btn:hover {
+  background: #ffe5e8;
+  border-color: #E0001B;
+}
+
+.comp-expand-btn {
+  display: grid;
+  place-items: center;
+  width: 31px;
+  height: 31px;
+  border: 1px solid #e2e2e2;
+  border-radius: 7px;
+  background: #fff;
+  color: #555;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.comp-expand-btn:hover {
+  background: #fff0f1;
+  border-color: #E0001B;
+  color: #E0001B;
+}
+
+/* =========================================================
+   DETTAGLIO COMPENSI
+========================================================= */
+
+.comp-detail-cell {
+  padding: 0 !important;
+  background: #fafafa;
+}
+
+.comp-detail {
+  padding: 21px 24px 24px;
+}
+
+.comp-detail-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 13px;
+}
+
+.comp-detail-heading h3 {
+  margin: 0;
+  color: #333;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.comp-detail-heading span {
+  color: #999;
+  font-size: 11px;
+}
+
+.comp-detail-list {
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.comp-detail-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 15px;
+  border-bottom: 1px solid #ededed;
+}
+
+.comp-detail-row:last-child {
+  border-bottom: 0;
+}
+
+.comp-detail-row strong {
+  color: #333;
+  font-size: 12px;
+}
+
+.comp-detail-row small {
+  display: block;
+  margin-top: 4px;
+  color: #888;
+  font-size: 10px;
+}
+
+.comp-detail-row > strong {
+  white-space: nowrap;
+}
+
+.comp-payments-heading {
+  margin-top: 23px;
+}
+
+.comp-no-detail {
+  margin: 0;
+  padding: 13px;
+  border: 1px dashed #ddd;
+  border-radius: 8px;
+  color: #999;
+  font-size: 12px;
+}
+
+.comp-detail-pay {
+  margin-top: 16px;
+}
+
+.comp-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.comp-detail-actions .comp-detail-pay {
+  margin-top: 0;
+}
+
+/* =========================================================
+   STATI VUOTI E CARICAMENTO
+========================================================= */
+
+.comp-empty,
+.comp-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 245px;
+  padding: 30px;
+  text-align: center;
+}
+
+.comp-empty-icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 13px;
+  background: #fff0f1;
+  color: #E0001B;
+}
+
+.comp-empty h3 {
+  margin: 17px 0 7px;
+  color: #333;
+  font-size: 15px;
+}
+
+.comp-empty p {
+  max-width: 420px;
+  margin: 0;
+  color: #888;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.comp-loading {
+  flex-direction: row;
+  gap: 12px;
+  min-height: 180px;
+  color: #666;
+  font-size: 13px;
+}
+
+/* =========================================================
+   AVVISI
+========================================================= */
+
+.comp-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.comp-alert button {
+  display: grid;
+  place-items: center;
+  margin-left: auto;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.comp-alert-error {
+  background: #fff0ef;
+  color: #b83e35;
+}
+
+.comp-alert-success {
+  background: #eaf8ef;
+  color: #16834a;
+}
+
+/* =========================================================
+   NOTE
+========================================================= */
+
+.comp-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px 15px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background: #f8f8f8;
+  color: #777;
+}
+
+.comp-note svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+.comp-note p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* =========================================================
+   MODALE
+========================================================= */
+
+.comp-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 15, 15, 0.55);
+}
+
+.comp-modal {
+  width: 100%;
+  max-width: 470px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.comp-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 22px 23px;
+  border-bottom: 1px solid #ededed;
+}
+
+.comp-modal-header span {
+  color: #E0001B;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.comp-modal-header h2 {
+  margin: 6px 0 0;
+  color: #202020;
+  font-size: 19px;
+}
+
+.comp-modal-header button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 7px;
+  background: #f3f3f3;
+  color: #555;
+  cursor: pointer;
+}
+
+.comp-modal-header button:hover {
+  background: #ffe5e8;
+  color: #E0001B;
+}
+
+.comp-modal-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 18px 22px 0;
+  padding: 14px;
+  border-radius: 8px;
+  background: #fff2f3;
+}
+
+.comp-modal-summary span {
+  color: #666;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.comp-modal-summary strong {
+  color: #E0001B;
+  font-size: 18px;
+}
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.comp-form {
+  display: flex;
+  flex-direction: column;
+  padding: 19px 22px 22px;
+}
+
+.comp-form label {
+  margin: 12px 0 7px;
+  color: #444;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.comp-form input,
+.comp-form select,
+.comp-form textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid #d8d8d8;
+  border-radius: 7px;
+  outline: none;
+  background: #fff;
+  color: #333;
+  font-family: inherit;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.comp-form textarea {
+  resize: vertical;
+}
+
+.comp-form input:focus,
+.comp-form select:focus,
+.comp-form textarea:focus {
+  border-color: #E0001B;
+  box-shadow: 0 0 0 3px rgba(224, 0, 27, 0.08);
+}
+
+.comp-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+/* =========================================================
+   ANIMAZIONE
+========================================================= */
+
+.comp-spin {
+  animation: comp-rotation 1s linear infinite;
+}
+
+@keyframes comp-rotation {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================================
+   PULSANTI ORE TOTALI E TARIFFA
+========================================================= */
+
+.comp-info-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 6px 9px;
+  border: 1px solid #efb8bf;
+  border-radius: 7px;
+  background: #fff5f6;
+  color: #c00018;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.comp-info-button:hover {
+  background: #ffe5e8;
+  border-color: #E0001B;
+}
+
+.comp-info-button strong {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.comp-info-button svg {
+  flex-shrink: 0;
+}
+
+/* =========================================================
+   PANNELLI AGGIUNTIVI
+========================================================= */
+
+.comp-extra-detail {
+  padding-top: 20px;
+  padding-bottom: 22px;
+}
+
+.comp-hours-value {
+  color: #E0001B !important;
+  font-size: 14px !important;
+  white-space: nowrap;
+}
+
+.comp-detail-total {
+  background: #fff2f3;
+}
+
+.comp-detail-total strong {
+  color: #c00018;
+  font-size: 13px;
+}
+
+/* =========================================================
+   DETTAGLIO TARIFFE
+========================================================= */
+
+.comp-tariffa-item {
+  padding: 15px;
+  border-bottom: 1px solid #ededed;
+}
+
+.comp-tariffa-item:last-child {
+  border-bottom: 0;
+}
+
+.comp-tariffa-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.comp-tariffa-header strong {
+  display: block;
+  color: #333;
+  font-size: 13px;
+}
+
+.comp-tariffa-header small {
+  display: block;
+  margin-top: 5px;
+  color: #888;
+  font-size: 11px;
+}
+
+.comp-tariffa-periodo {
+  color: #999;
+  font-size: 10px;
+  text-align: right;
+}
+
+.comp-tariffa-valore {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #555;
+  font-size: 12px;
+}
+
+.comp-tariffa-valore > strong {
+  color: #E0001B;
+  font-size: 13px;
+}
+
+.comp-tariffa-fascia {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 9px 11px;
+  border-radius: 7px;
+  background: #f7f7f7;
+}
+
+.comp-tariffa-fascia span {
+  color: #666;
+  font-size: 11px;
+}
+
+.comp-tariffa-fascia strong {
+  color: #c00018;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   RICEVUTE
+========================================================= */
+
+.comp-file-hint {
+  display: block;
+  margin-top: -6px;
+  color: #777;
+  font-size: 12px;
+}
+
+.comp-file-selected {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 13px;
+  border: 1px solid #efb8bf;
+  border-radius: 8px;
+  background: #fff5f6;
+  color: #c00018;
+  font-size: 13px;
+}
+
+.comp-file-selected span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.comp-file-selected button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  color: #666;
+  cursor: pointer;
+}
+
+.comp-ricevuta-button {
+  margin-top: 9px;
+  width: fit-content;
+  color: #c00018;
+  font-size: 12px;
+}
+
+/* =========================================================
+   CATEGORIE E MACRO-CATEGORIE
+========================================================= */
+
+.comp-category-row td {
+  padding: 0 !important;
+  background: #fff4f5;
+  border-top: 2px solid #efb8bf;
+  border-bottom: 1px solid #efb8bf;
+}
+
+.comp-category-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 17px 20px;
+}
+
+.comp-category-heading strong {
+  color: #202020;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.comp-category-heading span {
+  color: #777;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.comp-category-row:not(:first-child) td {
+  border-top-width: 3px;
+}
+
+.comp-category-row td {
+  box-shadow: inset 0 1px 0 rgba(224, 0, 27, 0.04);
+}
+
+/* =========================================================
+   MESSAGGIO CATEGORIA SENZA ISTRUTTORI
+========================================================= */
+
+.comp-category-empty,
+.comp-category-empty td {
+  background: #fff;
+}
+
+.comp-category-empty td {
+  padding: 0 !important;
+  border-bottom: 0;
+}
+
+.comp-category-empty-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  margin: 12px 14px 20px;
+  padding: 17px 20px;
+  border: 1px dashed #e8b9bf;
+  border-radius: 9px;
+  background: #fff9fa;
+  color: #777;
+  text-align: center;
+}
+
+.comp-category-empty-content svg {
+  flex: 0 0 auto;
+  color: #d17b86;
+}
+
+.comp-category-empty-content p {
+  margin: 0;
+  color: #777;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.comp-category-empty-content strong {
+  color: #555;
+  font-weight: 750;
+}
+
+/* =========================================================
+   RESPONSIVE - LAPTOP E TABLET
+========================================================= */
+
+@media (min-width: 1551px) {
+  .comp-page {
+    max-width: 1650px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .comp-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .comp-content {
+    padding: 19px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .comp-page-header {
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .comp-page-brand {
+    gap: 13px;
+  }
+
+  .comp-page-brand img {
+    flex-basis: 65px;
+    width: 65px;
+    height: 65px;
+  }
+
+  .comp-page-header h1 {
+    font-size: 22px;
+  }
+
+  .comp-page-header p {
+    max-width: 440px;
+  }
+
+  .comp-header-actions {
+    gap: 7px;
+  }
+
+  .comp-header-actions .comp-btn {
+    min-height: 39px;
+    padding: 0 11px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 900px) {
+  .comp-page {
+    gap: 20px;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .comp-row-actions {
+    justify-content: flex-start;
+  }
+
+  .comp-category-heading {
+    padding: 15px 16px;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 768px) {
+  .comp-page-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .comp-page-brand {
+    width: 100%;
+  }
+
+  .comp-page-header h1 {
+    font-size: 21px;
+  }
+
+  .comp-page-header p {
+    max-width: 100%;
+    line-height: 1.5;
+  }
+
+  .comp-header-actions {
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .comp-header-actions .comp-btn {
+    flex: 0 1 auto;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE - SMARTPHONE
+========================================================= */
+
+@media (max-width: 700px) {
+  .comp-page {
+    gap: 17px;
+    padding: 0 2px 24px;
+  }
+
+  .comp-periodo {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 13px;
+    padding: 14px;
+  }
+
+  .comp-periodo-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .comp-periodo-controls strong {
+    min-width: 0;
+    font-size: 13px;
+  }
+
+  .comp-summary {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .comp-summary-card {
+    min-height: 88px;
+    padding: 14px;
+  }
+
+  .comp-summary-card strong {
+    font-size: 20px;
+  }
+
+  .comp-content {
+    padding: 14px;
+  }
+
+  .comp-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .comp-table {
+    min-width: 760px;
+  }
+
+  .comp-detail {
+    padding: 16px 12px;
+  }
+
+  .comp-detail-row {
+    padding: 11px;
+  }
+
+  .comp-detail-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .comp-modal-overlay {
+    align-items: flex-end;
+    padding: 10px;
+  }
+
+  .comp-modal {
+    max-height: 92vh;
+    border-radius: 12px;
+  }
+
+  .comp-modal-header {
+    padding: 18px;
+  }
+
+  .comp-form {
+    padding: 16px 18px 20px;
+  }
+
+  .comp-modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .comp-modal-actions .comp-btn {
+    width: 100%;
+  }
+
+  .comp-info-button {
+    min-width: 110px;
+  }
+
+  .comp-tariffa-header {
+    flex-direction: column;
+  }
+
+  .comp-tariffa-periodo {
+    text-align: left;
+  }
+
+  .comp-category-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+    padding: 13px;
+  }
+
+  .comp-category-empty-content {
+    align-items: flex-start;
+    margin: 10px 8px 16px;
+    padding: 14px;
+    text-align: left;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE HEADER - SMARTPHONE
+========================================================= */
+
+@media (max-width: 600px) {
+  .comp-page-header {
+    gap: 13px;
+    padding: 13px;
+  }
+
+  .comp-page-brand {
+    align-items: center;
+    gap: 12px;
+  }
+
+  .comp-page-brand img {
+    flex-basis: 54px;
+    width: 54px;
+    height: 54px;
+    padding: 3px;
+    border-radius: 9px;
+  }
+
+  .comp-page-header h1 {
+    margin: 4px 0 6px;
+    font-size: 20px;
+  }
+
+  .comp-eyebrow {
+    margin-bottom: 4px;
+    font-size: 9px;
+  }
+
+  .comp-page-header p {
+    font-size: 11px;
+  }
+
+  .comp-header-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .comp-header-actions > * {
+    width: 100%;
+  }
+
+  .comp-header-actions .comp-btn {
+    width: 100%;
+    min-height: 39px;
+    padding: 0 13px;
+    font-size: 11px;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE - SMARTPHONE PICCOLI
+========================================================= */
+
+@media (max-width: 400px) {
+  .comp-summary-card {
+    gap: 11px;
+    padding: 12px;
+  }
+
+  .comp-summary-icon {
+    flex-basis: 39px;
+    width: 39px;
+    height: 39px;
+  }
+
+  .comp-summary-card strong {
+    font-size: 18px;
+  }
+
+  .comp-periodo-controls {
+    gap: 9px;
+  }
+
+  .comp-category-empty-content {
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .comp-category-empty-content p {
+    font-size: 11px;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE HEADER - SMARTPHONE MOLTO PICCOLI
+========================================================= */
+
+@media (max-width: 360px) {
+  .comp-page-header h1 {
+    font-size: 18px;
+  }
+
+  .comp-page-brand img {
+    flex-basis: 48px;
+    width: 48px;
+    height: 48px;
+  }
+}
+
+/* =========================================================
+   SPAZIATURA DESKTOP - COERENTE CON ISTRUTTORI
+========================================================= */
+
+@media (min-width: 1025px) {
+  .comp-page {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 28px 36px 40px;
+    box-sizing: border-box;
+  }
+
+  .comp-page-header {
+    margin-bottom: 8px;
+    padding: 20px 23px;
+  }
+}
+
+@media (min-width: 1551px) {
+  .comp-page {
+    max-width: 1650px;
+  }
+}
